@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 基礎觀念 — AI 大補帖</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">跳到主要內容</a>
+
+<button class="menu-toggle" aria-label="開啟選單">&#9776;</button>
+<div class="sidebar-backdrop"></div>
+
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-company">
+        <div class="sidebar-company-logo">VOC</div>
+        <div class="sidebar-company-text"><span class="sidebar-company-name">華克電腦</span><br>客製貼心 專業懂你</div>
+      </div>
+      <div class="sidebar-logo">&#x1F4A1; AI 大補帖</div>
+      <p>你的專屬 AI 入門指南</p>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#x1F3E0;</span> 首頁大廳</a></li>
+      <li><a href="ai101.html" class="active"><span class="nav-icon" aria-hidden="true">&#x1F4D6;</span> AI 基礎觀念</a></li>
+      <li><a href="models.html"><span class="nav-icon" aria-hidden="true">&#x1F3C6;</span> AI 模型比較</a></li>
+      <li><a href="tools.html"><span class="nav-icon" aria-hidden="true">&#x1F9F0;</span> AI 工具推薦</a></li>
+      <li><a href="prompts.html"><span class="nav-icon" aria-hidden="true">&#x1F680;</span> Prompt 資料庫</a></li>
+      <li><a href="setup.html"><span class="nav-icon" aria-hidden="true">&#x2699;</span> 安裝與註冊指南</a></li>
+    </ul>
+  </aside>
+
+  <main class="main-content" id="main-content">
+    <div class="content-wrapper">
+
+      <div class="page-header">
+        <h2>&#x1F4D6; AI 基礎觀念與名詞解釋</h2>
+        <p>點擊卡片展開詳細說明，用最白話的方式搞懂這些常聽到的 AI 名詞。</p>
+      </div>
+
+      <h3 class="card-section-title"><span class="card-level card-level-essential">必懂</span> 新手一定要知道的概念</h3>
+      <div class="card-grid">
+
+        <div class="flip-card open">
+          <div class="flip-card-header" role="button" aria-expanded="true" tabindex="0" aria-controls="flip-body-1">
+            <h3>&#x1F916; AI（人工智慧）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-1">
+            <div class="flip-card-content">
+              <p>讓電腦模仿人類思考、學習和做決定的技術。現在最紅的就是能「跟你聊天」的 AI 助理，你問它問題，它會用文字回答你。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：AI 就像一個讀過超多書的助理，你問它什麼它都能回答，但它有時候也會「掰」（見下方「幻覺」）。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：打開 ChatGPT，跟它說「你好，請用一句話自我介紹」，體驗一下 AI 對話的感覺。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-2">
+            <h3>&#x1F9E0; LLM（大型語言模型）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-2">
+            <div class="flip-card-content">
+              <p>Large Language Model 的縮寫。它是 AI 聊天助理的「大腦」——透過閱讀網路上數十億篇文章，學會了人類語言的規律，才能跟你自然對話。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：如果 AI 是一台車，LLM 就是它的引擎。ChatGPT 的引擎叫 GPT-4o，Claude 的引擎叫 Claude Sonnet。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：問 ChatGPT「你的模型版本是什麼？」，它會告訴你它用的是哪顆引擎。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-3">
+            <h3>&#x270D;&#xFE0F; Prompt（提示詞）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-3">
+            <div class="flip-card-content">
+              <p>就是你打進聊天框的那段文字。Prompt 寫得好，AI 回答就精準；寫得模糊，AI 就亂猜。這也是為什麼本指南提供了 <a href="prompts.html">Prompt 資料庫</a>。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：Prompt 就像你跟餐廳點菜——「隨便」會得到不可預期的東西，「不要香菜、少辣、飯多一點」才會拿到你想要的。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：分別輸入「寫一封信」和「用專業但友善的語氣，寫一封 200 字以內的商務感謝信給客戶王先生」，比較兩次結果的差異。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-4">
+            <h3>&#x1F47B; 幻覺（Hallucination）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-4">
+            <div class="flip-card-content">
+              <p>AI 一本正經地胡說八道。它可能編造一個不存在的事實、虛構一篇論文、捏造一串數據，而且語氣極度自信，讓你很難發現。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：就像一個很會講話但不查資料的同事——講的話頭頭是道，但細節不一定是真的。所以 AI 給的答案，重要的一定要自己再確認。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：問 AI 一個你很熟的專業問題，看看它的回答是否 100% 正確。養成「信但驗證」的習慣。發現 AI 答錯時，可以用 <a href="prompts.html#cat-debug">Prompt 資料庫的「AI 除錯與糾正」</a> 來教它改正！</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-5">
+            <h3>&#x1F522; Token（語言碎片）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-5">
+            <div class="flip-card-content">
+              <p>AI 不是一字一字讀的，它把文字拆成小碎片（Token）來處理。一個中文字大約 1-2 個 Token，英文則 1 個單字約 1 個 Token。付費方案通常就是在算 Token 用量。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：Token 就像手機的「流量」——免費方案每月有限額，超過就要付費或等下個月。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：當免費額度用完時，AI 會提示你「今日已達上限」。隔天再來或升級付費即可。</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="card-section-title mt-xl"><span class="card-level card-level-advanced">進階</span> 想深入了解可以看這些</h3>
+      <div class="card-grid">
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-6">
+            <h3>&#x2601;&#xFE0F; 雲端 AI vs. 地端 AI</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-6">
+            <div class="flip-card-content">
+              <p><strong>雲端 AI：</strong>你的問題傳到遠端伺服器處理，像 ChatGPT、Claude、Gemini 都是。優點是很聰明，缺點是需要連網、資料會傳出去。</p>
+              <p style="margin-top: 0.5rem;"><strong>地端 AI：</strong>AI 模型裝在你自己電腦上跑，不需要連網。優點是隱私好、離線可用，缺點是吃硬體效能、通常沒有雲端版聰明。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：雲端 AI 像叫外送（方便但要等配送），地端 AI 像自己煮（食材在家就能做，但廚藝有限）。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：如果你的電腦有搭載 NPU，可以在 Windows 的「Copilot」搜尋框離線試用地端 AI 功能。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-7">
+            <h3>&#x1F4BB; NPU（神經處理器）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-7">
+            <div class="flip-card-content">
+              <p>Neural Processing Unit，新一代筆電內建的專用 AI 晶片。它能加速執行 AI 任務（如語音辨識、即時翻譯），同時省電。搭載 NPU 的筆電通常被稱為「AI PC」。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：CPU 是筆電的「全能工人」，GPU 是「繪圖專家」，NPU 就是專門處理 AI 的「AI 專家」——術業有專攻，效率更高。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：在 Windows「工作管理員」&rarr;「效能」分頁查看是否有 NPU 項目，有的話恭喜，你的電腦是 AI PC！</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-8">
+            <h3>&#x1F4CF; Context Window（上下文窗口）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-8">
+            <div class="flip-card-content">
+              <p>AI 一次能「記住」的對話長度。就像人的短期記憶有限一樣，AI 聊太久也會忘記前面講的內容。各模型的 Context Window 大小不同。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：就像你的桌面空間——桌子越大，能同時攤開的文件越多。Context Window 越大，AI 記住的對話就越長。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：聊很長一段對話後，問 AI「我一開始問你什麼？」，看它是否還記得。記不住就是超出 Context Window 了。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-9">
+            <h3>&#x1F9D1;&#x200D;&#x1F4BC; AI Agent（AI 代理人）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-9">
+            <div class="flip-card-content">
+              <p>一般的 AI 只會「回答問題」，但 AI Agent 能<strong>自己拆解任務、規劃步驟、呼叫工具、執行行動</strong>。簡單說，它不只是顧問，更像是一個能實際做事的員工。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：一般 AI 像導航——告訴你怎麼走但不幫你開車。AI Agent 像自駕車——你只要說目的地，它自己開過去。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：在 ChatGPT 裡讓它「幫你搜尋最新新聞並整理摘要」，這就是 Agent 行為——它會自己去搜尋再幫你整理。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-10">
+            <h3>&#x1F3A8; 多模態（Multimodal）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-10">
+            <div class="flip-card-content">
+              <p>AI 不只能處理文字，還能「看懂圖片」、「聽懂語音」、「生成圖片」。同時處理多種媒體類型的能力就叫多模態。目前主流 AI（ChatGPT、Gemini、Claude）都已支援。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：以前的 AI 像收音機只能聽聲音，多模態 AI 像智慧電視——能看、能聽、能說、能畫。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：用手機拍一張名片照片上傳給 ChatGPT，請它幫你把名片資訊整理成表格。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-11">
+            <h3>&#x1F4DA; RAG（檢索增強生成）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-11">
+            <div class="flip-card-content">
+              <p>Retrieval-Augmented Generation 的縮寫。讓 AI 先去「查資料」再回答，而不是只靠記憶。這大幅減少幻覺，也能讓 AI 回答你公司內部的專屬知識。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：一般 AI 像閉卷考試（只靠記憶），RAG 像開卷考試（可以翻書找答案）——準確度大幅提升。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：在 ChatGPT 上傳一份 PDF 報告，然後針對報告內容提問——這就是最簡單的 RAG 應用。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-12">
+            <h3>&#x1F321;&#xFE0F; Temperature（溫度）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-12">
+            <div class="flip-card-content">
+              <p>控制 AI 回答的「隨機程度」。溫度低（接近 0）→ 回答穩定一致，適合翻譯、資料整理。溫度高（接近 1）→ 回答更有創意但不穩定，適合腦力激盪、寫小說。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：溫度低像一板一眼的會計師，溫度高像天馬行空的藝術家。大部分 AI 助理已幫你調好了，不需要自己設定。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：對同一個問題問 AI 兩次，如果答案差很多，表示溫度偏高；如果幾乎一樣，表示溫度偏低。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card-header" role="button" aria-expanded="false" tabindex="0" aria-controls="flip-body-13">
+            <h3>&#x1F527; Fine-tuning（微調）</h3>
+            <span class="toggle-icon">&#x25BC;</span>
+          </div>
+          <div class="flip-card-body" id="flip-body-13">
+            <div class="flip-card-content">
+              <p>用你自己的資料「額外訓練」AI，讓它在特定領域表現更好。例如用大量客服對話訓練，讓 AI 學會你公司的產品知識和回答風格。</p>
+              <div class="analogy">&#x1F4AC; 白話比喻：LLM 是從學校畢業的新人，Fine-tuning 是你帶他在職訓練——教他公司的 SOP、產品知識和行話。</div>
+              <div class="try-it">&#x1F4A1; 你可以試試看：Fine-tuning 需要技術背景，一般人用 RAG（上傳文件讓 AI 參考）就能達到類似效果，門檻更低。</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">VOC</div>
+          <span class="footer-company-name">華克電腦</span>
+        </div>
+        <p class="footer-slogan">客製貼心 專業懂你</p>
+        <p class="footer-desc">專注於客製化電腦組裝與專業維修服務，提供筆電、桌機、周邊配件等全方位 3C 解決方案。</p>
+        <a href="https://www.facebook.com/VOGUE.computer.company" target="_blank" rel="noopener" class="footer-link">Facebook 粉絲專頁 &#x2197;</a>
+        <p class="footer-copyright">&#x00A9; 華克電腦股份有限公司 &#x2014; 本指南由華克電腦精心製作</p>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

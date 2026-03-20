@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 模型比較 — AI 大補帖</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">跳到主要內容</a>
+
+<button class="menu-toggle" aria-label="開啟選單">&#9776;</button>
+<div class="sidebar-backdrop"></div>
+
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-company">
+        <div class="sidebar-company-logo">VOC</div>
+        <div class="sidebar-company-text"><span class="sidebar-company-name">華克電腦</span><br>客製貼心 專業懂你</div>
+      </div>
+      <div class="sidebar-logo">&#x1F4A1; AI 大補帖</div>
+      <p>你的專屬 AI 入門指南</p>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#x1F3E0;</span> 首頁大廳</a></li>
+      <li><a href="ai101.html"><span class="nav-icon" aria-hidden="true">&#x1F4D6;</span> AI 基礎觀念</a></li>
+      <li><a href="models.html" class="active"><span class="nav-icon" aria-hidden="true">&#x1F3C6;</span> AI 模型比較</a></li>
+      <li><a href="tools.html"><span class="nav-icon" aria-hidden="true">&#x1F9F0;</span> AI 工具推薦</a></li>
+      <li><a href="prompts.html"><span class="nav-icon" aria-hidden="true">&#x1F680;</span> Prompt 資料庫</a></li>
+      <li><a href="setup.html"><span class="nav-icon" aria-hidden="true">&#x2699;</span> 安裝與註冊指南</a></li>
+    </ul>
+  </aside>
+
+  <main class="main-content" id="main-content">
+    <div class="content-wrapper">
+
+      <div class="page-header">
+        <h2>&#x1F3C6; AI 模型比較</h2>
+        <p>市面上主流 AI 助理完整比較，幫你找到最適合的那一套。<br>
+        <span style="font-size:0.85rem; color:var(--color-text-secondary);">想看更多實用工具？請到 <a href="tools.html">AI 工具推薦</a>。</span></p>
+      </div>
+
+      <div class="model-table-wrapper">
+        <table class="model-table">
+          <caption class="sr-only">主流 AI 模型比較表</caption>
+          <thead>
+            <tr>
+              <th scope="col">模型名稱</th>
+              <th scope="col">開發公司</th>
+              <th scope="col">適合情境</th>
+              <th scope="col">特色與優勢</th>
+              <th scope="col">費用</th>
+              <th scope="col">官方網站</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="model-row-chatgpt">
+              <td><span class="model-name model-name-chatgpt">ChatGPT</span></td>
+              <td>OpenAI</td>
+              <td>寫作、程式碼、綜合任務、圖片生成</td>
+              <td>功能最全面、外掛生態最豐富、支援語音對話與圖片輸入</td>
+              <td><span class="badge badge-free">免費可用</span> <a href="https://openai.com/chatgpt/pricing/" target="_blank" rel="noopener" class="badge badge-paid badge-link">Plus $20/月 &#x2197;</a></td>
+              <td><a href="https://chat.openai.com/" target="_blank" rel="noopener" class="model-link">chat.openai.com &#x2197;</a></td>
+            </tr>
+            <tr class="model-row-claude">
+              <td><span class="model-name model-name-claude">Claude</span></td>
+              <td>Anthropic</td>
+              <td>長文閱讀、財報分析、翻譯、寫作</td>
+              <td>文筆最自然流暢、邏輯推理極佳、可處理超長文件（約 15 萬字）</td>
+              <td><span class="badge badge-free">免費可用</span> <a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener" class="badge badge-paid badge-link">Pro $20/月 &#x2197;</a></td>
+              <td><a href="https://claude.ai/" target="_blank" rel="noopener" class="model-link">claude.ai &#x2197;</a></td>
+            </tr>
+            <tr class="model-row-gemini">
+              <td><span class="model-name model-name-gemini">Gemini</span></td>
+              <td>Google</td>
+              <td>搜尋最新資訊、Google 生態整合</td>
+              <td>能即時搜尋網路、與 Gmail / Google Docs 深度整合</td>
+              <td><span class="badge badge-free">免費可用</span> <a href="https://one.google.com/about/ai-premium" target="_blank" rel="noopener" class="badge badge-paid badge-link">Advanced $20/月 &#x2197;</a></td>
+              <td><a href="https://gemini.google.com/" target="_blank" rel="noopener" class="model-link">gemini.google.com &#x2197;</a></td>
+            </tr>
+            <tr class="model-row-copilot">
+              <td><span class="model-name model-name-copilot">Copilot</span></td>
+              <td>Microsoft</td>
+              <td>Office 辦公、Windows 操作、圖片生成</td>
+              <td>內建於 Windows 系統、可操作 Word/Excel/PPT、DALL-E 畫圖</td>
+              <td><span class="badge badge-free">免費可用</span> <a href="https://www.microsoft.com/en-us/store/b/copilotpro" target="_blank" rel="noopener" class="badge badge-paid badge-link">Pro $20/月 &#x2197;</a></td>
+              <td><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener" class="model-link">copilot.microsoft.com &#x2197;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="model-cards">
+        <div class="model-card model-card-chatgpt">
+          <h3>&#x1F7E2; ChatGPT</h3>
+          <dl>
+            <dt>開發公司</dt><dd>OpenAI</dd>
+            <dt>適合情境</dt><dd>寫作、程式碼、綜合任務、圖片生成</dd>
+            <dt>特色</dt><dd>功能最全面、外掛生態最豐富、支援語音對話與圖片輸入</dd>
+            <dt>費用</dt><dd><span class="badge badge-free">免費可用</span> <a href="https://openai.com/chatgpt/pricing/" target="_blank" rel="noopener" class="badge badge-paid badge-link">Plus $20/月 &#x2197;</a></dd>
+            <dt>官網</dt><dd><a href="https://chat.openai.com/" target="_blank" rel="noopener">chat.openai.com &#x2197;</a></dd>
+          </dl>
+        </div>
+        <div class="model-card model-card-claude">
+          <h3>&#x1F7E0; Claude</h3>
+          <dl>
+            <dt>開發公司</dt><dd>Anthropic</dd>
+            <dt>適合情境</dt><dd>長文閱讀、財報分析、翻譯、寫作</dd>
+            <dt>特色</dt><dd>文筆最自然流暢、邏輯推理極佳、可處理超長文件（約 15 萬字）</dd>
+            <dt>費用</dt><dd><span class="badge badge-free">免費可用</span> <a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener" class="badge badge-paid badge-link">Pro $20/月 &#x2197;</a></dd>
+            <dt>官網</dt><dd><a href="https://claude.ai/" target="_blank" rel="noopener">claude.ai &#x2197;</a></dd>
+          </dl>
+        </div>
+        <div class="model-card model-card-gemini">
+          <h3>&#x1F535; Gemini</h3>
+          <dl>
+            <dt>開發公司</dt><dd>Google</dd>
+            <dt>適合情境</dt><dd>搜尋最新資訊、Google 生態整合</dd>
+            <dt>特色</dt><dd>能即時搜尋網路、與 Gmail / Google Docs 深度整合</dd>
+            <dt>費用</dt><dd><span class="badge badge-free">免費可用</span> <a href="https://one.google.com/about/ai-premium" target="_blank" rel="noopener" class="badge badge-paid badge-link">Advanced $20/月 &#x2197;</a></dd>
+            <dt>官網</dt><dd><a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com &#x2197;</a></dd>
+          </dl>
+        </div>
+        <div class="model-card model-card-copilot">
+          <h3>&#x1F7E3; Copilot</h3>
+          <dl>
+            <dt>開發公司</dt><dd>Microsoft</dd>
+            <dt>適合情境</dt><dd>Office 辦公、Windows 操作、圖片生成</dd>
+            <dt>特色</dt><dd>內建於 Windows 系統、可操作 Word/Excel/PPT、DALL-E 畫圖</dd>
+            <dt>費用</dt><dd><span class="badge badge-free">免費可用</span> <a href="https://www.microsoft.com/en-us/store/b/copilotpro" target="_blank" rel="noopener" class="badge badge-paid badge-link">Pro $20/月 &#x2197;</a></dd>
+            <dt>官網</dt><dd><a href="https://copilot.microsoft.com/" target="_blank" rel="noopener">copilot.microsoft.com &#x2197;</a></dd>
+          </dl>
+        </div>
+      </div>
+
+      <!-- ===== 四大 AI 功能深度解析 ===== -->
+      <div class="section-divider">
+        <h3 class="section-divider-title">&#x1F50D; 四大 AI 功能深度解析</h3>
+        <p class="section-divider-desc">不只是聊天機器人——每個 AI 都有各自的「超能力」，了解它們才能用對工具。</p>
+      </div>
+
+      <!-- ChatGPT 深度介紹 -->
+      <div class="model-deep-dive deep-dive-chatgpt">
+        <h4 class="deep-dive-title">&#x1F7E2; ChatGPT <span class="deep-dive-company">OpenAI</span></h4>
+        <p class="deep-dive-subtitle">功能最全面的 AI 助理，什麼都能做一點，是新手的最佳起點。</p>
+
+        <div class="feature-grid">
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F5E3;</span>
+            <div>
+              <strong>語音對話</strong>
+              <p>像打電話一樣跟 AI 聊天，支援即時語音輸入和回覆，可以練英文口說或邊開車邊問問題。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F3A8;</span>
+            <div>
+              <strong>DALL-E 圖片生成</strong>
+              <p>輸入文字就能畫圖。「畫一隻穿太空裝的柴犬」——幾秒鐘就給你一張精美插畫。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F50D;</span>
+            <div>
+              <strong>Deep Research 深度研究</strong>
+              <p>AI 自動搜尋多個網站、交叉比對資料，產出一份完整的研究報告。寫報告神器。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F9E9;</span>
+            <div>
+              <strong>GPTs 商店</strong>
+              <p>像手機 App Store，有數千個別人做好的專用 AI（寫履歷、練面試、學語言），一鍵就能用。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F4DD;</span>
+            <div>
+              <strong>Canvas 協作畫布</strong>
+              <p>在右側視窗即時編輯文章或程式碼，AI 可以幫你改寫、翻譯、調整語氣，像 Google Docs 一樣協作。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F9E0;</span>
+            <div>
+              <strong>記憶功能</strong>
+              <p>AI 會記住你的偏好（例如「我是行銷部門」），下次對話自動帶入，不用每次重新說明。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="free-vs-paid">
+          <div class="plan-col plan-free">
+            <h5>&#x2705; 免費版就能用</h5>
+            <ul>
+              <li>GPT-4o mini 模型</li>
+              <li>基本圖片生成</li>
+              <li>檔案和圖片上傳</li>
+              <li>瀏覽 GPTs 商店</li>
+              <li>基本語音對話</li>
+            </ul>
+          </div>
+          <div class="plan-col plan-paid">
+            <h5>&#x1F451; Plus（<a href="https://openai.com/chatgpt/pricing/" target="_blank" rel="noopener">$20/月 &#x2197;</a>）升級什麼</h5>
+            <ul>
+              <li>最新 GPT-5 模型（更聰明）</li>
+              <li>無限圖片生成 + DALL-E 3</li>
+              <li>Deep Research 深度研究</li>
+              <li>完整 Canvas 協作</li>
+              <li>Sora 影片生成（有限額度）</li>
+              <li>擴展記憶 + 優先回應速度</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Claude 深度介紹 -->
+      <div class="model-deep-dive deep-dive-claude">
+        <h4 class="deep-dive-title">&#x1F7E0; Claude <span class="deep-dive-company">Anthropic</span></h4>
+        <p class="deep-dive-subtitle">文筆最好、邏輯最強的 AI，特別擅長處理長文件和專業分析。</p>
+
+        <div class="feature-grid">
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F4DA;</span>
+            <div>
+              <strong>超長上下文（約 15-50 萬字）</strong>
+              <p>可以一次讀完一整本書或數百頁的合約。其他 AI 記不住前面講的，Claude 還記得清清楚楚。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F3AD;</span>
+            <div>
+              <strong>Artifacts 即時預覽</strong>
+              <p>Claude 寫的網頁、圖表、程式碼會在右側即時預覽，就像一個迷你工作台，改到滿意為止。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F4C2;</span>
+            <div>
+              <strong>Projects 專案空間</strong>
+              <p>把相關文件丟進同一個 Project，Claude 會記住所有資料。下次回來接著問，不用重新上傳。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x270D;&#xFE0F;</span>
+            <div>
+              <strong>自然流暢的文筆</strong>
+              <p>寫出來的中文最像「人寫的」，翻譯品質極高。寫文案、報告、信件，Claude 的用詞最到位。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F4BB;</span>
+            <div>
+              <strong>程式碼能力頂尖</strong>
+              <p>在全球程式碼測試中拿下最高分。不只能寫程式，還能直接幫你操作電腦（Computer Use 功能）。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F6E1;</span>
+            <div>
+              <strong>最重視安全</strong>
+              <p>最不會「亂掰」的 AI，遇到不確定的問題會坦白說「我不確定」，不會編造假資料騙你。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="free-vs-paid">
+          <div class="plan-col plan-free">
+            <h5>&#x2705; 免費版就能用</h5>
+            <ul>
+              <li>Claude Sonnet 模型</li>
+              <li>基本聊天 + 檔案分析</li>
+              <li>Artifacts 即時預覽</li>
+              <li>圖片理解（上傳圖片問問題）</li>
+              <li>每 5 小時約 9-15 則訊息</li>
+            </ul>
+          </div>
+          <div class="plan-col plan-paid">
+            <h5>&#x1F451; Pro（<a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">$20/月 &#x2197;</a>）升級什麼</h5>
+            <ul>
+              <li>5 倍使用量</li>
+              <li>最強 Opus 模型</li>
+              <li>Projects 專案空間（無限制）</li>
+              <li>超長文件處理（50 萬字+）</li>
+              <li>優先回應速度</li>
+              <li>搶先體驗新功能</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gemini 深度介紹 -->
+      <div class="model-deep-dive deep-dive-gemini">
+        <h4 class="deep-dive-title">&#x1F535; Gemini <span class="deep-dive-company">Google</span></h4>
+        <p class="deep-dive-subtitle">與 Google 生態完美融合，能即時搜尋最新資訊，Gmail / Docs / Sheets 用戶的首選。</p>
+
+        <div class="feature-grid">
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F310;</span>
+            <div>
+              <strong>即時網路搜尋</strong>
+              <p>其他 AI 的知識有「截止日」，Gemini 能直接搜尋最新的網路資訊回答你，查時事最好用。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F48E;</span>
+            <div>
+              <strong>Gems 自訂 AI 專家</strong>
+              <p>建立你專屬的 AI 角色，例如「我的 SEO 顧問」、「我的英文老師」，每次開啟直接進入角色。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F3A8;</span>
+            <div>
+              <strong>Canvas 創意工作區</strong>
+              <p>把文字轉成網頁、資訊圖表、互動測驗、語音摘要。做簡報素材或學習教材超方便。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F50D;</span>
+            <div>
+              <strong>Deep Research 深度研究</strong>
+              <p>AI 自動幫你做研究，可以從 Gmail、Google Drive 抓取你自己的資料，產出專業報告。免費版也能用！</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F4E7;</span>
+            <div>
+              <strong>Google Workspace 深度整合</strong>
+              <p>直接在 Gmail 裡摘要信件、在 Google Docs 裡改文章、在 Sheets 裡寫公式。不用切換視窗。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F399;</span>
+            <div>
+              <strong>Gemini Live 語音對話</strong>
+              <p>用語音跟 AI 即時對話，還能打開相機讓 AI「看」你面前的東西（例如拍菜單翻譯）。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="free-vs-paid">
+          <div class="plan-col plan-free">
+            <h5>&#x2705; 免費版就能用</h5>
+            <ul>
+              <li>Gemini 2.5 Flash 模型</li>
+              <li>即時網路搜尋</li>
+              <li>圖片生成和上傳</li>
+              <li>Deep Research（Flash 版）</li>
+              <li>Canvas 基本功能</li>
+              <li>Gemini Live 語音對話</li>
+            </ul>
+          </div>
+          <div class="plan-col plan-paid">
+            <h5>&#x1F451; Advanced（<a href="https://one.google.com/about/ai-premium" target="_blank" rel="noopener">$20/月 &#x2197;</a>）升級什麼</h5>
+            <ul>
+              <li>最新 Gemini 3 模型</li>
+              <li>100 萬 Token 超長上下文</li>
+              <li>無限制 Deep Research</li>
+              <li>Veo 3 影片生成</li>
+              <li>完整 Google Workspace AI 整合</li>
+              <li>2TB Google One 雲端空間</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copilot 深度介紹 -->
+      <div class="model-deep-dive deep-dive-copilot">
+        <h4 class="deep-dive-title">&#x1F7E3; Copilot <span class="deep-dive-company">Microsoft</span></h4>
+        <p class="deep-dive-subtitle">你的筆電已經內建！直接按 Win+C 就能用，跟 Office 和 Windows 整合最深。</p>
+
+        <div class="feature-grid">
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F4BB;</span>
+            <div>
+              <strong>Windows 系統整合</strong>
+              <p>不用開瀏覽器，按 Win+C 就叫出來。可以幫你調系統設定、找檔案、甚至控制 App。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F3A8;</span>
+            <div>
+              <strong>DALL-E 免費畫圖</strong>
+              <p>免費版就能用 DALL-E 3 生成圖片，也能在小畫家（Paint）裡直接 AI 繪圖，超方便。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F4CA;</span>
+            <div>
+              <strong>Office 深度整合</strong>
+              <p>在 Word 裡幫你寫草稿、在 Excel 裡分析資料寫公式、在 PowerPoint 裡自動生成簡報。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F441;</span>
+            <div>
+              <strong>Copilot Vision</strong>
+              <p>AI 能「看到」你的螢幕畫面，理解你在做什麼，主動提供相關建議。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F310;</span>
+            <div>
+              <strong>Bing 搜尋整合</strong>
+              <p>回答問題時自動搜尋網路，每個回答都附上參考來源連結，方便查證。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">&#x1F916;</span>
+            <div>
+              <strong>Agent 自動化</strong>
+              <p>在 Word / Excel / PPT 裡啟動 Agent 模式，AI 會自己思考、修改文件，像有個助理在旁邊幫忙。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="free-vs-paid">
+          <div class="plan-col plan-free">
+            <h5>&#x2705; 免費版就能用</h5>
+            <ul>
+              <li>GPT-4 模型（Windows 內建）</li>
+              <li>DALL-E 3 免費畫圖</li>
+              <li>Bing 搜尋整合</li>
+              <li>基本 Windows 操作輔助</li>
+              <li>Edge 瀏覽器 AI 側欄</li>
+            </ul>
+          </div>
+          <div class="plan-col plan-paid">
+            <h5>&#x1F451; Pro（<a href="https://www.microsoft.com/en-us/store/b/copilotpro" target="_blank" rel="noopener">$20/月 &#x2197;</a>）升級什麼</h5>
+            <ul>
+              <li>Office 365 完整 AI 整合</li>
+              <li>Word / Excel / PPT AI 功能</li>
+              <li>Agent 自動化模式</li>
+              <li>優先回應速度</li>
+              <li>DALL-E 4 搶先體驗</li>
+              <li>Excel Python 進階分析</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== 功能比較一覽表 ===== -->
+      <h3 class="tool-category-title mt-2xl">&#x1F4CB; 功能比較一覽表</h3>
+      <p class="comparison-legend">&#x2705; = 免費可用｜&#x1F451; = 付費才有｜&#x274C; = 不支援</p>
+
+      <div class="model-table-wrapper">
+        <table class="model-table model-table-sm">
+          <caption class="sr-only">AI 模型功能比較一覽表</caption>
+          <thead>
+            <tr>
+              <th scope="col">功能</th>
+              <th scope="col">ChatGPT</th>
+              <th scope="col">Claude</th>
+              <th scope="col">Gemini</th>
+              <th scope="col">Copilot</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>文字對話</strong></td><td>&#x2705;</td><td>&#x2705;</td><td>&#x2705;</td><td>&#x2705;</td></tr>
+            <tr><td><strong>圖片上傳理解</strong></td><td>&#x2705;</td><td>&#x2705;</td><td>&#x2705;</td><td>&#x2705;</td></tr>
+            <tr><td><strong>檔案上傳分析</strong></td><td>&#x2705;</td><td>&#x2705;</td><td>&#x2705;</td><td>&#x2705;</td></tr>
+            <tr><td><strong>即時網路搜尋</strong></td><td>&#x2705;</td><td>&#x274C;</td><td>&#x2705;</td><td>&#x2705;</td></tr>
+            <tr><td><strong>AI 圖片生成</strong></td><td>&#x1F451;</td><td>&#x274C;</td><td>&#x2705;</td><td>&#x2705;</td></tr>
+            <tr><td><strong>語音對話</strong></td><td>&#x2705;</td><td>&#x274C;</td><td>&#x2705;</td><td>&#x274C;</td></tr>
+            <tr><td><strong>影片生成</strong></td><td>&#x1F451; Sora</td><td>&#x274C;</td><td>&#x1F451; Veo 3</td><td>&#x274C;</td></tr>
+            <tr><td><strong>Deep Research</strong></td><td>&#x1F451;</td><td>&#x274C;</td><td>&#x2705;</td><td>&#x274C;</td></tr>
+            <tr><td><strong>超長文件處理</strong></td><td>&#x1F451;</td><td>&#x2705; 最強</td><td>&#x1F451;</td><td>&#x274C;</td></tr>
+            <tr><td><strong>自訂 AI 角色</strong></td><td>&#x2705; GPTs</td><td>&#x1F451; Projects</td><td>&#x2705; Gems</td><td>&#x274C;</td></tr>
+            <tr><td><strong>Office 整合</strong></td><td>&#x274C;</td><td>&#x274C;</td><td>&#x274C;</td><td>&#x1F451;</td></tr>
+            <tr><td><strong>Google 整合</strong></td><td>&#x274C;</td><td>&#x274C;</td><td>&#x2705;</td><td>&#x274C;</td></tr>
+            <tr><td><strong>Windows 內建</strong></td><td>&#x274C;</td><td>&#x274C;</td><td>&#x274C;</td><td>&#x2705;</td></tr>
+            <tr><td><strong>程式碼能力</strong></td><td>&#x2B50;&#x2B50;&#x2B50;&#x2B50;</td><td>&#x2B50;&#x2B50;&#x2B50;&#x2B50;&#x2B50;</td><td>&#x2B50;&#x2B50;&#x2B50;</td><td>&#x2B50;&#x2B50;&#x2B50;</td></tr>
+            <tr><td><strong>文筆自然度</strong></td><td>&#x2B50;&#x2B50;&#x2B50;&#x2B50;</td><td>&#x2B50;&#x2B50;&#x2B50;&#x2B50;&#x2B50;</td><td>&#x2B50;&#x2B50;&#x2B50;</td><td>&#x2B50;&#x2B50;&#x2B50;</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="setup-section mt-xl">
+        <h3>&#x1F3AF; 不知道選哪個？看這裡</h3>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>先從 ChatGPT 開始</h4>
+              <p>它是目前使用者最多、教學資源最豐富的 AI 助理，遇到問題最容易 Google 到答案。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>需要讀長文件？試試 Claude</h4>
+              <p>如果你常需要分析報告、讀合約、處理大量文字，Claude 的長文處理能力遠超其他選手。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>重度 Google / Office 用戶？</h4>
+              <p>如果你日常離不開 Gmail 和 Google Docs，Gemini 整合最順；如果你是 Word / Excel 重度使用者，Copilot 更適合你。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">VOC</div>
+          <span class="footer-company-name">華克電腦</span>
+        </div>
+        <p class="footer-slogan">客製貼心 專業懂你</p>
+        <p class="footer-desc">專注於客製化電腦組裝與專業維修服務，提供筆電、桌機、周邊配件等全方位 3C 解決方案。</p>
+        <a href="https://www.facebook.com/VOGUE.computer.company" target="_blank" rel="noopener" class="footer-link">Facebook 粉絲專頁 &#x2197;</a>
+        <p class="footer-copyright">&#x00A9; 華克電腦股份有限公司 &#x2014; 本指南由華克電腦精心製作</p>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>

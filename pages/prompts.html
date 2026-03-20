@@ -1,0 +1,1893 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt 資料庫 — AI 大補帖</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">跳到主要內容</a>
+
+<button class="menu-toggle" aria-label="開啟選單">&#9776;</button>
+<div class="sidebar-backdrop"></div>
+
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-company">
+        <div class="sidebar-company-logo">VOC</div>
+        <div class="sidebar-company-text"><span class="sidebar-company-name">華克電腦</span><br>客製貼心 專業懂你</div>
+      </div>
+      <div class="sidebar-logo">&#x1F4A1; AI 大補帖</div>
+      <p>你的專屬 AI 入門指南</p>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html"><span class="nav-icon" aria-hidden="true">&#x1F3E0;</span> 首頁大廳</a></li>
+      <li><a href="ai101.html"><span class="nav-icon" aria-hidden="true">&#x1F4D6;</span> AI 基礎觀念</a></li>
+      <li><a href="models.html"><span class="nav-icon" aria-hidden="true">&#x1F3C6;</span> AI 模型比較</a></li>
+      <li><a href="tools.html"><span class="nav-icon" aria-hidden="true">&#x1F9F0;</span> AI 工具推薦</a></li>
+      <li><a href="prompts.html" class="active"><span class="nav-icon" aria-hidden="true">&#x1F680;</span> Prompt 資料庫</a></li>
+      <li><a href="setup.html"><span class="nav-icon" aria-hidden="true">&#x2699;</span> 安裝與註冊指南</a></li>
+    </ul>
+  </aside>
+
+  <main class="main-content" id="main-content">
+    <div class="content-wrapper">
+
+      <div class="page-header">
+        <h2>&#x1F680; 百工 Prompt 資料庫</h2>
+        <p>看著空白對話框不知道打什麼？選一個 Prompt 複製貼上就對了！<br><span class="var-slot">[紫色方括號]</span> 是需要替換成你自己內容的地方。</p>
+      </div>
+
+      <!-- ===== 快捷行動列：複製後去哪裡？ ===== -->
+      <div class="ai-quick-launch">
+        <span class="quick-launch-label">&#x1F4CB; 複製 Prompt 後，開啟 AI 來貼上：</span>
+        <div class="quick-launch-links">
+          <a href="https://chat.openai.com/" target="_blank" rel="noopener" class="quick-launch-btn ql-chatgpt">&#x1F7E2; ChatGPT</a>
+          <a href="https://claude.ai/" target="_blank" rel="noopener" class="quick-launch-btn ql-claude">&#x1F7E0; Claude</a>
+          <a href="https://gemini.google.com/" target="_blank" rel="noopener" class="quick-launch-btn ql-gemini">&#x1F535; Gemini</a>
+          <a class="quick-launch-btn ql-copilot" title="按 Windows+C 或點擊工作列的 Copilot 圖示">&#x1F7E3; Copilot（按 Win+C）</a>
+        </div>
+      </div>
+
+      <!-- ===== Tab Bar ===== -->
+      <div class="tab-bar" role="tablist">
+        <button class="tab-btn active" data-tab="featured" role="tab" id="tab-btn-featured" aria-selected="true" aria-controls="tab-featured">&#x2B50; 優選</button>
+        <button class="tab-btn" data-tab="all" role="tab" id="tab-btn-all" aria-selected="false" aria-controls="tab-all">&#x1F4CB; 全部</button>
+      </div>
+
+      <!-- ===== Tab 1: 優選 ===== -->
+      <div class="tab-panel active" id="tab-featured" role="tabpanel" aria-labelledby="tab-btn-featured">
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="daily">日常</button>
+          <button class="filter-btn" data-filter="writing">寫作</button>
+          <button class="filter-btn" data-filter="marketing">行銷</button>
+          <button class="filter-btn" data-filter="business">業務</button>
+          <button class="filter-btn" data-filter="analysis">分析</button>
+          <button class="filter-btn" data-filter="translation">翻譯</button>
+          <button class="filter-btn" data-filter="learning">學習</button>
+          <button class="filter-btn" data-filter="office">辦公</button>
+          <button class="filter-btn" data-filter="creative">創意</button>
+          <button class="filter-btn" data-filter="health">健康</button>
+          <button class="filter-btn" data-filter="travel">旅遊</button>
+          <button class="filter-btn" data-filter="summarize">摘要</button>
+          <button class="filter-btn" data-filter="coding">程式</button>
+        </div>
+
+        <div class="prompt-list">
+
+          <div class="prompt-card" data-tags="writing business">
+            <div class="prompt-card-header">
+              <h3>撰寫商務郵件</h3>
+              <div class="prompt-tags"><span class="prompt-tag">寫作</span><span class="prompt-tag">業務</span></div>
+            </div>
+            <div class="prompt-body">你是一位資深商務秘書，擅長撰寫專業且得體的商務書信。
+
+請幫我寫一封商務郵件給 <span class="var-slot">[客戶名稱]</span>，主旨是 <span class="var-slot">[主旨]</span>。
+
+信件語氣要專業但友善，內容需包含：
+1. 開場問候
+2. <span class="var-slot">[要傳達的重點]</span>
+3. 明確的行動呼籲（例如：回信確認、安排會議時間）
+4. 結尾禮貌收束
+
+長度控制在 200 字以內，使用繁體中文。
+輸出格式：直接給我可複製貼上的完整信件，主旨欄和本文分開。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="office business">
+            <div class="prompt-card-header">
+              <h3>會議紀錄整理</h3>
+              <div class="prompt-tags"><span class="prompt-tag">辦公</span><span class="prompt-tag">業務</span></div>
+            </div>
+            <div class="prompt-body">以下是今天會議的逐字紀錄，請幫我整理成結構化的會議紀錄：
+
+<span class="var-slot">[貼上會議逐字稿或重點]</span>
+
+請依照以下格式輸出：
+- 會議主題：
+- 日期 / 與會人員：
+- 討論重點（條列式）：
+- 決議事項：
+- 待辦事項（含負責人與期限）：</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="marketing creative">
+            <div class="prompt-card-header">
+              <h3>社群貼文生成</h3>
+              <div class="prompt-tags"><span class="prompt-tag">行銷</span><span class="prompt-tag">創意</span></div>
+            </div>
+            <div class="prompt-body">你是一位社群行銷專家，熟悉台灣各大社群平台的內容風格與演算法偏好。
+
+請幫我撰寫一篇 <span class="var-slot">[Facebook / Instagram / LINE]</span> 的社群貼文。
+
+產品/活動：<span class="var-slot">[產品名稱或活動內容]</span>
+目標受眾：<span class="var-slot">[例如：25-40 歲上班族]</span>
+語氣風格：<span class="var-slot">[輕鬆活潑 / 專業知性 / 促銷緊迫感]</span>
+是否需要 Hashtag：是
+
+請提供 3 個不同版本讓我挑選，每個版本標註適合的發布時段。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="translation">
+            <div class="prompt-card-header">
+              <h3>專業翻譯（中英對照）</h3>
+              <div class="prompt-tags"><span class="prompt-tag">翻譯</span></div>
+            </div>
+            <div class="prompt-body">請將以下內容翻譯成 <span class="var-slot">[英文 / 日文 / 其他語言]</span>，並提供中外對照版本。
+
+翻譯要求：
+- 語氣：<span class="var-slot">[正式商務 / 日常口語 / 技術文件]</span>
+- 專有名詞請保留原文並加括號註解
+- 如有多種翻法，請列出最推薦的版本
+
+原文如下：
+<span class="var-slot">[貼上要翻譯的內容]</span></div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="analysis office">
+            <div class="prompt-card-header">
+              <h3>Excel 資料分析</h3>
+              <div class="prompt-tags"><span class="prompt-tag">分析</span><span class="prompt-tag">辦公</span></div>
+            </div>
+            <div class="prompt-body">你是一位資料分析師，擅長從雜亂數據中找出商業洞察。
+
+我有一份 Excel 資料（如下），請幫我進行分析：
+
+<span class="var-slot">[貼上表格資料，或描述欄位名稱與資料內容]</span>
+
+請幫我：
+1. 找出關鍵趨勢或異常值
+2. 用條列式摘要重點發現
+3. 建議可以製作哪些圖表來視覺化
+4. 如果需要 Excel 公式，請直接提供可複製的公式
+
+輸出格式：用 Markdown 表格呈現關鍵數據，每個發現附上「所以呢？」的行動建議。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="marketing writing">
+            <div class="prompt-card-header">
+              <h3>產品文案撰寫</h3>
+              <div class="prompt-tags"><span class="prompt-tag">行銷</span><span class="prompt-tag">寫作</span></div>
+            </div>
+            <div class="prompt-body">請幫我撰寫 <span class="var-slot">[產品名稱]</span> 的產品介紹文案。
+
+產品特點：
+<span class="var-slot">[列出 3-5 個產品特色]</span>
+
+目標客群：<span class="var-slot">[誰會買這個產品]</span>
+文案用途：<span class="var-slot">[網頁商品頁 / DM 傳單 / 電商平台]</span>
+語氣：吸引人但不浮誇，強調實際好處
+
+請提供：標題（20 字內）+ 副標 + 正文（300 字內）。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="learning">
+            <div class="prompt-card-header">
+              <h3>概念學習助手</h3>
+              <div class="prompt-tags"><span class="prompt-tag">學習</span></div>
+            </div>
+            <div class="prompt-body">你是一位善於用白話文教學的老師，能把複雜概念講得連阿嬤都聽得懂。
+
+我想學習 <span class="var-slot">[主題名稱]</span>，但我是完全的新手。
+
+請用以下方式幫我入門：
+1. 先用一句話解釋這個概念（像跟小學生說話那樣簡單）
+2. 再給一個日常生活中的比喻
+3. 列出學習這個主題最重要的 5 個關鍵字，各附一句解釋
+4. 推薦一個最適合新手的學習路徑（先學什麼、再學什麼）
+5. 給一個「今天就能做」的小練習
+
+請使用繁體中文回答。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="business writing">
+            <div class="prompt-card-header">
+              <h3>企劃書大綱生成</h3>
+              <div class="prompt-tags"><span class="prompt-tag">業務</span><span class="prompt-tag">寫作</span></div>
+            </div>
+            <div class="prompt-body">請幫我產生一份 <span class="var-slot">[企劃類型，如：行銷企劃 / 活動提案 / 新產品上市計畫]</span> 的大綱。
+
+背景：<span class="var-slot">[簡述專案背景]</span>
+目標：<span class="var-slot">[想達成什麼]</span>
+預算範圍：<span class="var-slot">[大約預算或「未定」]</span>
+時程：<span class="var-slot">[預計執行多久]</span>
+
+請包含以下章節：
+1. 專案背景與目標
+2. 目標受眾分析
+3. 策略與執行方案
+4. 時程規劃（甘特圖式）
+5. 預算分配
+6. 預期效益與 KPI</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="business writing">
+            <div class="prompt-card-header">
+              <h3>客訴 / 客服回覆</h3>
+              <div class="prompt-tags"><span class="prompt-tag">業務</span><span class="prompt-tag">寫作</span></div>
+            </div>
+            <div class="prompt-body">客戶反映了以下問題：
+
+<span class="var-slot">[貼上客戶的訊息或描述問題]</span>
+
+請幫我草擬一封回覆，要求：
+- 語氣：同理心 + 專業，不卑不亢
+- 先表達理解與歉意
+- 說明原因或處理方式
+- 提供補償方案（如適用）：<span class="var-slot">[折扣 / 換貨 / 退款 / 其他]</span>
+- 結尾留下後續聯繫方式
+
+長度控制在 150 字以內。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="creative marketing">
+            <div class="prompt-card-header">
+              <h3>創意發想 / 腦力激盪</h3>
+              <div class="prompt-tags"><span class="prompt-tag">創意</span><span class="prompt-tag">行銷</span></div>
+            </div>
+            <div class="prompt-body">你是一位創意總監，擅長用 SCAMPER 等創意技法產生突破性點子。
+
+我正在進行 <span class="var-slot">[專案/活動名稱]</span> 的創意發想。
+
+主題：<span class="var-slot">[核心主題]</span>
+限制條件：<span class="var-slot">[預算、時間、場地等限制]</span>
+目標感受：<span class="var-slot">[希望參與者/觀眾有什麼感覺]</span>
+
+請用「發散思維」幫我產生 10 個創意點子，每個點子包含：
+- 點子名稱（一句話）
+- 簡要說明（2-3 句話）
+- 可行性評分（高/中/低）
+
+最後請挑出你認為最有潛力的 3 個，說明原因。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="daily">
+            <div class="prompt-card-header">
+              <h3>今天晚餐吃什麼</h3>
+              <div class="prompt-tags"><span class="prompt-tag">日常</span></div>
+            </div>
+            <div class="prompt-body">你是一位親切的營養師兼美食顧問。
+
+我今天想要吃 <span class="var-slot">[中式 / 西式 / 日式 / 隨便]</span> 的晚餐。
+家裡冰箱有：<span class="var-slot">[列出你有的食材，沒有就寫「不限」]</span>
+人數：<span class="var-slot">[幾人份]</span>
+限制：<span class="var-slot">[例如：不吃辣 / 素食 / 減醣 / 無限制]</span>
+
+請推薦 3 道菜的組合，每道菜附上：
+1. 菜名
+2. 簡單做法（5 步驟以內）
+3. 預估料理時間
+
+先從最省時的組合開始推薦。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="daily">
+            <div class="prompt-card-header">
+              <h3>日常問題快問快答</h3>
+              <div class="prompt-tags"><span class="prompt-tag">日常</span></div>
+            </div>
+            <div class="prompt-body">你是一位萬事通生活顧問，回答簡潔實用。
+
+我遇到一個生活問題：<span class="var-slot">[描述你的問題，例如：衣服染色怎麼救、水龍頭漏水、3C 產品選購]</span>
+
+請幫我：
+1. 用一句話直接回答重點
+2. 給 2-3 個具體解決步驟
+3. 如果需要買東西，告訴我去哪買、大概多少錢
+4. 提醒我一個常見的錯誤做法（避免踩雷）
+
+請用繁體中文，口語化一點。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="health daily">
+            <div class="prompt-card-header">
+              <h3>健康飲食規劃</h3>
+              <div class="prompt-tags"><span class="prompt-tag">健康</span><span class="prompt-tag">日常</span></div>
+            </div>
+            <div class="prompt-body">你是一位註冊營養師，擅長為忙碌的上班族設計實用飲食計畫。
+
+我的基本資料：
+- 性別/年齡：<span class="var-slot">[例如：女/30歲]</span>
+- 目標：<span class="var-slot">[減重 / 增肌 / 維持健康 / 改善體力]</span>
+- 飲食限制：<span class="var-slot">[例如：乳糖不耐 / 素食 / 無限制]</span>
+- 預算：<span class="var-slot">[一天三餐大約花多少]</span>
+
+請幫我規劃一天三餐+一份點心的菜單，需包含：
+1. 每餐的具體菜色（外食或自煮都可以）
+2. 大約的熱量和蛋白質
+3. 一個容易執行的小提醒
+
+注意：這是飲食參考，不能取代醫師建議。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="health">
+            <div class="prompt-card-header">
+              <h3>運動計畫生成器</h3>
+              <div class="prompt-tags"><span class="prompt-tag">健康</span></div>
+            </div>
+            <div class="prompt-body">你是一位私人健身教練，專為運動新手設計安全有效的計畫。
+
+我的狀況：
+- 運動經驗：<span class="var-slot">[完全沒有 / 偶爾走路 / 有基礎]</span>
+- 目標：<span class="var-slot">[減脂 / 增肌 / 改善體態 / 紓壓]</span>
+- 可運動時間：每週 <span class="var-slot">[幾天]</span>，每次 <span class="var-slot">[幾分鐘]</span>
+- 器材：<span class="var-slot">[無器材 / 啞鈴 / 健身房]</span>
+
+請幫我設計一週的運動計畫，每天列出：
+1. 運動項目（附簡單動作說明）
+2. 組數和次數
+3. 休息時間
+
+請從最簡單的強度開始，避免受傷。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="travel daily">
+            <div class="prompt-card-header">
+              <h3>旅遊行程規劃</h3>
+              <div class="prompt-tags"><span class="prompt-tag">旅遊</span><span class="prompt-tag">日常</span></div>
+            </div>
+            <div class="prompt-body">你是一位經驗豐富的旅遊規劃師，熟悉各地景點和在地美食。
+
+我想規劃一趟旅行：
+- 目的地：<span class="var-slot">[例如：台南兩天一夜 / 日本東京五天]</span>
+- 旅伴：<span class="var-slot">[獨旅 / 情侶 / 親子 / 朋友]</span>
+- 預算：<span class="var-slot">[每人大約多少]</span>
+- 偏好：<span class="var-slot">[美食 / 文化 / 自然 / 購物 / 都要]</span>
+- 交通方式：<span class="var-slot">[開車 / 搭大眾運輸]</span>
+
+請幫我規劃完整行程，格式如下：
+每天列出：上午/下午/晚上的行程安排、推薦餐廳、預估花費。
+最後給一份「行前準備清單」。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="summarize office">
+            <div class="prompt-card-header">
+              <h3>長文摘要神器</h3>
+              <div class="prompt-tags"><span class="prompt-tag">摘要</span><span class="prompt-tag">辦公</span></div>
+            </div>
+            <div class="prompt-body">你是一位專業的文件分析師，擅長從大量文字中抓出核心重點。
+
+請幫我摘要以下內容：
+
+<span class="var-slot">[貼上文章、報告、新聞或任何長文]</span>
+
+輸出格式：
+1. 一句話摘要（30 字以內）
+2. 三個核心重點（條列式，每點 1-2 句）
+3. 關鍵數據或事實（如果有的話）
+4. 我應該知道的結論或行動建議
+
+摘要長度控制在原文的 1/5 以內，使用繁體中文。</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="summarize learning">
+            <div class="prompt-card-header">
+              <h3>YouTube / Podcast 重點整理</h3>
+              <div class="prompt-tags"><span class="prompt-tag">摘要</span><span class="prompt-tag">學習</span></div>
+            </div>
+            <div class="prompt-body">你是一位內容策展人，擅長萃取影音內容的精華。
+
+我看了/聽了一段 <span class="var-slot">[YouTube 影片 / Podcast / 線上課程]</span>，以下是內容重點或逐字稿：
+
+<span class="var-slot">[貼上逐字稿或你記得的內容]</span>
+
+請幫我整理成學習筆記：
+1. 主題一句話概括
+2. 核心觀點（3-5 個，條列式）
+3. 印象最深的金句或案例
+4. 我可以如何應用在工作/生活中（2-3 個建議）
+5. 延伸學習：推薦相關的關鍵字讓我繼續搜尋</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+          <div class="prompt-card" data-tags="coding office">
+            <div class="prompt-card-header">
+              <h3>Excel 公式 / 程式碼生成</h3>
+              <div class="prompt-tags"><span class="prompt-tag">程式</span><span class="prompt-tag">辦公</span></div>
+            </div>
+            <div class="prompt-body">你是一位 Excel 和程式高手，擅長用最簡單的方式解決自動化問題。
+
+我想要做的事：<span class="var-slot">[用白話描述你想達成的效果，例如：把 A 欄的姓名和 B 欄的電話合併成「姓名-電話」的格式]</span>
+
+使用工具：<span class="var-slot">[Excel / Google Sheets / Python / 不確定]</span>
+我的程度：<span class="var-slot">[完全不會 / 會基本操作 / 有一點基礎]</span>
+
+請提供：
+1. 可以直接複製貼上的公式或程式碼
+2. 逐步說明這段公式/程式碼在做什麼（用白話文）
+3. 如果有更簡單的替代做法，也請告訴我</div>
+            <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ===== Tab 2: 全部 ===== -->
+      <div class="tab-panel" id="tab-all" role="tabpanel" aria-labelledby="tab-btn-all">
+
+        <div class="prompt-search-bar">
+          <input type="search" class="prompt-search" placeholder="&#x1F50D; 搜尋提示詞（輸入關鍵字即時篩選）...">
+        </div>
+
+        <div class="category-nav">
+          <button class="cat-btn" data-cat="cat-work">&#x1F4BC; 工作</button>
+          <button class="cat-btn" data-cat="cat-marketing">&#x1F4F1; 行銷</button>
+          <button class="cat-btn" data-cat="cat-learning">&#x1F4DA; 學習</button>
+          <button class="cat-btn" data-cat="cat-daily">&#x1F3E0; 日常</button>
+          <button class="cat-btn" data-cat="cat-health">&#x1F4AA; 健康</button>
+          <button class="cat-btn" data-cat="cat-travel">&#x2708;&#xFE0F; 旅遊</button>
+          <button class="cat-btn" data-cat="cat-summarize">&#x1F4CB; 摘要</button>
+          <button class="cat-btn" data-cat="cat-coding">&#x1F4BB; 程式</button>
+          <button class="cat-btn" data-cat="cat-communication">&#x1F4AC; 溝通</button>
+          <button class="cat-btn" data-cat="cat-finance">&#x1F4B0; 理財</button>
+          <button class="cat-btn" data-cat="cat-family">&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467; 親子</button>
+          <button class="cat-btn" data-cat="cat-image">&#x1F3A8; 繪圖</button>
+          <button class="cat-btn" data-cat="cat-file">&#x1F4C1; 檔案</button>
+          <button class="cat-btn" data-cat="cat-debug">&#x1F50D; 除錯</button>
+        </div>
+
+        <div class="prompt-sections">
+
+          <!-- ── 💼 工作與職場 ── -->
+          <section class="prompt-section" id="cat-work">
+            <h3 class="section-title">&#x1F4BC; 工作與職場</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="writing business" data-searchable="撰寫商務郵件 商務 email 信件 客戶">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 撰寫商務郵件</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">寫作</span><span class="prompt-tag">業務</span></div>
+                </div>
+                <div class="prompt-body">你是一位資深商務秘書，擅長撰寫專業且得體的商務書信。
+
+請幫我寫一封商務郵件給 <span class="var-slot">[客戶名稱]</span>，主旨是 <span class="var-slot">[主旨]</span>。
+
+信件語氣要專業但友善，內容需包含：
+1. 開場問候
+2. <span class="var-slot">[要傳達的重點]</span>
+3. 明確的行動呼籲（例如：回信確認、安排會議時間）
+4. 結尾禮貌收束
+
+長度控制在 200 字以內，使用繁體中文。
+輸出格式：直接給我可複製貼上的完整信件，主旨欄和本文分開。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="office business" data-searchable="會議紀錄整理 meeting 筆記 待辦">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 會議紀錄整理</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">辦公</span><span class="prompt-tag">業務</span></div>
+                </div>
+                <div class="prompt-body">以下是今天會議的逐字紀錄，請幫我整理成結構化的會議紀錄：
+
+<span class="var-slot">[貼上會議逐字稿或重點]</span>
+
+請依照以下格式輸出：
+- 會議主題：
+- 日期 / 與會人員：
+- 討論重點（條列式）：
+- 決議事項：
+- 待辦事項（含負責人與期限）：</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="business writing" data-searchable="企劃書大綱 提案 proposal 行銷計畫">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 企劃書大綱生成</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">業務</span><span class="prompt-tag">寫作</span></div>
+                </div>
+                <div class="prompt-body">請幫我產生一份 <span class="var-slot">[企劃類型，如：行銷企劃 / 活動提案 / 新產品上市計畫]</span> 的大綱。
+
+背景：<span class="var-slot">[簡述專案背景]</span>
+目標：<span class="var-slot">[想達成什麼]</span>
+預算範圍：<span class="var-slot">[大約預算或「未定」]</span>
+時程：<span class="var-slot">[預計執行多久]</span>
+
+請包含：專案背景與目標、目標受眾分析、策略與執行方案、時程規劃、預算分配、預期效益與 KPI。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="business writing" data-searchable="客訴 客服回覆 投訴 抱怨 道歉">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 客訴 / 客服回覆</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">業務</span><span class="prompt-tag">寫作</span></div>
+                </div>
+                <div class="prompt-body">客戶反映了以下問題：
+
+<span class="var-slot">[貼上客戶的訊息或描述問題]</span>
+
+請幫我草擬一封回覆，要求：
+- 語氣：同理心 + 專業，不卑不亢
+- 先表達理解與歉意
+- 說明原因或處理方式
+- 提供補償方案（如適用）：<span class="var-slot">[折扣 / 換貨 / 退款 / 其他]</span>
+- 結尾留下後續聯繫方式
+
+長度控制在 150 字以內。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="analysis office" data-searchable="Excel 資料分析 數據 報表 圖表">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; Excel 資料分析</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">分析</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位資料分析師，擅長從雜亂數據中找出商業洞察。
+
+我有一份 Excel 資料（如下），請幫我進行分析：
+
+<span class="var-slot">[貼上表格資料，或描述欄位名稱與資料內容]</span>
+
+請幫我：
+1. 找出關鍵趨勢或異常值
+2. 用條列式摘要重點發現
+3. 建議可以製作哪些圖表來視覺化
+4. 如果需要 Excel 公式，請直接提供可複製的公式</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="office writing" data-searchable="簡報 PPT PowerPoint 投影片 報告">
+                <div class="prompt-card-header">
+                  <h3>簡報大綱生成</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">辦公</span><span class="prompt-tag">寫作</span></div>
+                </div>
+                <div class="prompt-body">你是一位簡報設計顧問，擅長用清晰邏輯組織複雜資訊。
+
+我要做一份簡報，主題是：<span class="var-slot">[簡報主題]</span>
+對象：<span class="var-slot">[給誰看？主管/客戶/同事/公開場合]</span>
+時間：<span class="var-slot">[預計報告幾分鐘]</span>
+重點訊息：<span class="var-slot">[你最想傳達的 1-3 個核心觀點]</span>
+
+請幫我產生：
+1. 簡報架構（每頁標題 + 要放什麼內容）
+2. 每頁的講者備註（口頭要講什麼）
+3. 建議的視覺呈現方式（圖表/圖片/數據）
+
+總頁數控制在 <span class="var-slot">[10-15]</span> 頁。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="office writing" data-searchable="週報 月報 工作報告 進度 summary">
+                <div class="prompt-card-header">
+                  <h3>工作週報 / 月報</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">辦公</span><span class="prompt-tag">寫作</span></div>
+                </div>
+                <div class="prompt-body">你是一位效率達人，擅長把雜亂工作內容整理成清晰報告。
+
+以下是我這週/月做的事：
+<span class="var-slot">[條列或隨意描述你做了什麼]</span>
+
+請幫我整理成工作報告，格式如下：
+1. 本週/月重點成果（3-5 項，用數據量化）
+2. 進行中事項與進度百分比
+3. 遇到的問題與解決方式
+4. 下週/月計畫
+5. 需要主管協助的事項
+
+語氣專業簡潔，每項控制在 1-2 句。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="business learning" data-searchable="面試 準備 自我介紹 求職 interview">
+                <div class="prompt-card-header">
+                  <h3>面試準備助手</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">業務</span><span class="prompt-tag">學習</span></div>
+                </div>
+                <div class="prompt-body">你是一位資深人資主管，面試過上千人，知道企業最在意什麼。
+
+我要面試的職位：<span class="var-slot">[公司名稱 + 職位名稱]</span>
+我的背景：<span class="var-slot">[簡述學歷、經歷、專長]</span>
+
+請幫我準備：
+1. 30 秒自我介紹（中文版）
+2. 最常被問的 5 個面試題目，附建議回答方向
+3. 我可以反問面試官的 3 個好問題
+4. 這個職位最可能的「壓力測試題」，教我怎麼應對
+
+語氣自信但不自大。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="translation business" data-searchable="英文信 email English 國外客戶">
+                <div class="prompt-card-header">
+                  <h3>職場英文信件</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">翻譯</span><span class="prompt-tag">業務</span></div>
+                </div>
+                <div class="prompt-body">你是一位中英雙語商務溝通專家。
+
+我要寫一封英文 email，情境是：<span class="var-slot">[例如：回覆國外客戶的報價詢問 / 跟進出貨進度 / 預約線上會議]</span>
+
+中文草稿或重點：
+<span class="var-slot">[用中文寫下你想表達的內容]</span>
+
+請提供：
+1. 完整英文信件（Subject + Body）
+2. 信件中文翻譯對照
+3. 標註 2-3 個常用商務片語供我學習</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="analysis office" data-searchable="合約 條款 法律文件 看不懂 白話">
+                <div class="prompt-card-header">
+                  <h3>合約 / 條款白話翻譯</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">分析</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位擅長白話解說的法律顧問。
+
+以下是一份合約/條款的內容：
+<span class="var-slot">[貼上合約或條款文字]</span>
+
+請幫我：
+1. 用白話文逐條解釋（像跟朋友聊天那樣）
+2. 標出對我「有利」和「要注意」的條款
+3. 列出常見的陷阱或模糊用語
+4. 如果要簽，建議我確認哪些事項
+
+注意：這是參考用，重要合約仍需諮詢專業律師。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="business office" data-searchable="KPI OKR 目標設定 績效 performance">
+                <div class="prompt-card-header">
+                  <h3>KPI / OKR 目標設定</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">業務</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位績效管理顧問，擅長設定 SMART 目標。
+
+我的職位：<span class="var-slot">[職稱]</span>
+部門：<span class="var-slot">[部門名稱]</span>
+主管期望的方向：<span class="var-slot">[例如：提升業績 / 降低成本 / 改善流程]</span>
+時間範圍：<span class="var-slot">[本季 / 上半年 / 全年]</span>
+
+請幫我設定 3-5 個 KPI 或 OKR，每個需包含：
+1. 目標描述（明確、可衡量）
+2. 衡量指標與目標數值
+3. 達成的關鍵行動（2-3 步）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 📱 行銷與創意 ── -->
+          <section class="prompt-section" id="cat-marketing">
+            <h3 class="section-title">&#x1F4F1; 行銷與創意</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="marketing creative" data-searchable="社群貼文 Facebook Instagram LINE 粉專">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 社群貼文生成</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">行銷</span><span class="prompt-tag">創意</span></div>
+                </div>
+                <div class="prompt-body">你是一位社群行銷專家，熟悉台灣各大社群平台的內容風格與演算法偏好。
+
+請幫我撰寫一篇 <span class="var-slot">[Facebook / Instagram / LINE]</span> 的社群貼文。
+
+產品/活動：<span class="var-slot">[產品名稱或活動內容]</span>
+目標受眾：<span class="var-slot">[例如：25-40 歲上班族]</span>
+語氣風格：<span class="var-slot">[輕鬆活潑 / 專業知性 / 促銷緊迫感]</span>
+
+請提供 3 個不同版本讓我挑選，每個版本標註適合的發布時段和建議 Hashtag。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="marketing writing" data-searchable="產品文案 商品描述 電商 上架 賣場">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 產品文案撰寫</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">行銷</span><span class="prompt-tag">寫作</span></div>
+                </div>
+                <div class="prompt-body">請幫我撰寫 <span class="var-slot">[產品名稱]</span> 的產品介紹文案。
+
+產品特點：<span class="var-slot">[列出 3-5 個產品特色]</span>
+目標客群：<span class="var-slot">[誰會買這個產品]</span>
+文案用途：<span class="var-slot">[網頁商品頁 / DM 傳單 / 電商平台]</span>
+語氣：吸引人但不浮誇，強調實際好處
+
+請提供：標題（20 字內）+ 副標 + 正文（300 字內）。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="creative marketing" data-searchable="創意發想 腦力激盪 brainstorm 點子 活動">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 創意發想 / 腦力激盪</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">創意</span><span class="prompt-tag">行銷</span></div>
+                </div>
+                <div class="prompt-body">你是一位創意總監，擅長用 SCAMPER 等創意技法產生突破性點子。
+
+我正在進行 <span class="var-slot">[專案/活動名稱]</span> 的創意發想。
+主題：<span class="var-slot">[核心主題]</span>
+限制條件：<span class="var-slot">[預算、時間、場地等限制]</span>
+
+請產生 10 個創意點子，每個附上名稱、說明（2 句）、可行性（高/中/低）。
+最後挑出最有潛力的 3 個並說明原因。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="marketing writing" data-searchable="SEO 部落格 blog 搜尋引擎 關鍵字">
+                <div class="prompt-card-header">
+                  <h3>SEO 文章撰寫</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">行銷</span><span class="prompt-tag">寫作</span></div>
+                </div>
+                <div class="prompt-body">你是一位 SEO 內容策略師，擅長寫出兼顧搜尋排名和閱讀體驗的文章。
+
+目標關鍵字：<span class="var-slot">[主要關鍵字]</span>
+文章主題：<span class="var-slot">[你想寫什麼]</span>
+目標讀者：<span class="var-slot">[誰會搜這個關鍵字]</span>
+字數：約 <span class="var-slot">[1000-2000]</span> 字
+
+請提供：
+1. SEO 友善的標題（含關鍵字，吸引點擊）
+2. Meta Description（155 字內）
+3. 文章大綱（H2/H3 標題架構）
+4. 完整文章內容
+5. 建議的內部連結錨點文字</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="marketing creative" data-searchable="廣告標題 文案 AB test 投放 Google Ads">
+                <div class="prompt-card-header">
+                  <h3>廣告標題 A/B Test</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">行銷</span><span class="prompt-tag">創意</span></div>
+                </div>
+                <div class="prompt-body">你是一位數位廣告投放專家，熟悉各平台的廣告文案規範。
+
+產品/服務：<span class="var-slot">[產品名稱]</span>
+投放平台：<span class="var-slot">[Facebook / Google / LINE / Instagram]</span>
+目標行動：<span class="var-slot">[點擊連結 / 加入購物車 / 填表單 / 下載]</span>
+賣點：<span class="var-slot">[最大的 1-2 個賣點]</span>
+
+請產生 5 組廣告文案，每組包含：
+1. 標題（25 字內）
+2. 描述文字（90 字內）
+3. CTA 按鈕文字
+4. 預期效果說明（這組文案打什麼心理）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="creative marketing" data-searchable="品牌命名 取名 slogan 標語 品牌">
+                <div class="prompt-card-header">
+                  <h3>品牌命名 / Slogan</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">創意</span><span class="prompt-tag">行銷</span></div>
+                </div>
+                <div class="prompt-body">你是一位品牌策略顧問，擅長創造令人印象深刻的名稱。
+
+我要為 <span class="var-slot">[產品/服務/店面/活動]</span> 取名。
+產業：<span class="var-slot">[什麼領域]</span>
+品牌個性：<span class="var-slot">[年輕活力 / 專業可靠 / 溫暖親切 / 高端質感]</span>
+目標客群：<span class="var-slot">[主要客群]</span>
+
+請提供：
+1. 10 個品牌名稱（中文 + 英文），附上命名理由
+2. 每個名稱搭配一句 Slogan
+3. 標註商標註冊可能衝突的風險（高/低）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="marketing writing" data-searchable="EDM 電子報 newsletter 促銷信 行銷信">
+                <div class="prompt-card-header">
+                  <h3>EDM / 電子報撰寫</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">行銷</span><span class="prompt-tag">寫作</span></div>
+                </div>
+                <div class="prompt-body">你是一位 Email 行銷專家，擅長寫出高開信率和點擊率的電子報。
+
+目的：<span class="var-slot">[促銷活動 / 新品上市 / 會員回饋 / 內容分享]</span>
+受眾：<span class="var-slot">[會員/潛在客戶/老客戶]</span>
+主要訊息：<span class="var-slot">[你最想傳達什麼]</span>
+
+請提供：
+1. 3 個信件主旨選項（讓人想點開的那種）
+2. 信件正文（含開場 hook、核心內容、CTA 按鈕文字）
+3. 建議發送時間</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 📚 學習與成長 ── -->
+          <section class="prompt-section" id="cat-learning">
+            <h3 class="section-title">&#x1F4DA; 學習與成長</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="learning" data-searchable="學習 入門 新手 概念 教學">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 概念學習助手</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span></div>
+                </div>
+                <div class="prompt-body">你是一位善於用白話文教學的老師。
+
+我想學習 <span class="var-slot">[主題名稱]</span>，我是完全的新手。
+
+請幫我：
+1. 用一句話解釋這個概念（像跟小學生說話那樣）
+2. 給一個日常生活中的比喻
+3. 列出最重要的 5 個關鍵字，各附一句解釋
+4. 推薦新手學習路徑
+5. 給一個「今天就能做」的小練習
+
+使用繁體中文。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="summarize learning" data-searchable="YouTube Podcast 影片 重點 筆記">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; YouTube / Podcast 重點整理</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">摘要</span><span class="prompt-tag">學習</span></div>
+                </div>
+                <div class="prompt-body">你是一位內容策展人，擅長萃取影音內容的精華。
+
+我看了 <span class="var-slot">[YouTube / Podcast / 線上課程]</span>，內容如下：
+<span class="var-slot">[貼上逐字稿或你記得的內容]</span>
+
+請整理成學習筆記：
+1. 主題一句話概括
+2. 核心觀點（3-5 個）
+3. 印象最深的金句或案例
+4. 如何應用在工作/生活中
+5. 延伸學習關鍵字</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="translation" data-searchable="翻譯 中英 日文 translation 對照">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 專業翻譯（中英對照）</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">翻譯</span></div>
+                </div>
+                <div class="prompt-body">請將以下內容翻譯成 <span class="var-slot">[英文 / 日文 / 其他語言]</span>，並提供中外對照版本。
+
+翻譯要求：
+- 語氣：<span class="var-slot">[正式商務 / 日常口語 / 技術文件]</span>
+- 專有名詞保留原文並加括號註解
+- 如有多種翻法，列出最推薦的版本
+
+原文：<span class="var-slot">[貼上要翻譯的內容]</span></div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="learning summarize" data-searchable="讀書筆記 書摘 閱讀 book 心得">
+                <div class="prompt-card-header">
+                  <h3>讀書筆記整理</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span><span class="prompt-tag">摘要</span></div>
+                </div>
+                <div class="prompt-body">你是一位閱讀教練，擅長把一本書的精華濃縮成可執行的筆記。
+
+我剛讀完 <span class="var-slot">[書名]</span>，作者是 <span class="var-slot">[作者名]</span>。
+
+以下是我畫的重點或記得的內容：
+<span class="var-slot">[貼上你的筆記或心得]</span>
+
+請幫我整理成：
+1. 一句話書摘（這本書在講什麼）
+2. 三大核心觀點
+3. 最實用的 3 個 Action Item（我明天就能開始做的事）
+4. 適合推薦給什麼樣的人看</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="learning translation" data-searchable="英文 學習 口說 對話 練習 English">
+                <div class="prompt-card-header">
+                  <h3>英文學習陪練</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span><span class="prompt-tag">翻譯</span></div>
+                </div>
+                <div class="prompt-body">你是一位友善的英文家教，會用中文解釋但盡量讓我多講英文。
+
+我的英文程度：<span class="var-slot">[初級 / 中級 / 中高級]</span>
+想練習的情境：<span class="var-slot">[日常對話 / 商務會議 / 旅遊 / 面試]</span>
+
+請用以下方式跟我互動：
+1. 先用英文問我一個問題（附中文翻譯）
+2. 等我回答後，幫我修正文法和用字
+3. 教我一個更道地的說法
+4. 再問下一個問題
+
+每次修正時用「你說的 → 更好的說法」格式。開始吧！</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="learning summarize" data-searchable="考試 證照 重點整理 複習 筆記">
+                <div class="prompt-card-header">
+                  <h3>考試重點整理</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span><span class="prompt-tag">摘要</span></div>
+                </div>
+                <div class="prompt-body">你是一位考試準備教練，擅長把大量內容濃縮成考前精華。
+
+我要準備 <span class="var-slot">[考試/證照名稱]</span>。
+以下是課本或講義的內容：
+<span class="var-slot">[貼上重點內容或章節大綱]</span>
+
+請幫我：
+1. 整理出必考重點（條列式）
+2. 容易混淆的概念對比表
+3. 用口訣或聯想法幫助記憶
+4. 出 5 題模擬測驗題（附答案解析）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="learning" data-searchable="術語 專有名詞 jargon 解釋 什麼意思">
+                <div class="prompt-card-header">
+                  <h3>解釋專業術語</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span></div>
+                </div>
+                <div class="prompt-body">你是一位跨領域知識翻譯官，能把任何專業術語講成白話。
+
+我看到一個不懂的詞彙：<span class="var-slot">[術語或專有名詞]</span>
+出現的情境：<span class="var-slot">[在什麼文章/對話中看到的]</span>
+
+請幫我：
+1. 用一句白話文解釋
+2. 給一個生活化的比喻
+3. 這個詞通常在什麼場合會用到
+4. 相關的 2-3 個詞彙一起學</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 🏠 日常生活 ── -->
+          <section class="prompt-section" id="cat-daily">
+            <h3 class="section-title">&#x1F3E0; 日常生活</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="daily" data-searchable="晚餐 料理 煮飯 食譜 吃什麼">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 今天晚餐吃什麼</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位親切的營養師兼美食顧問。
+
+我今天想吃 <span class="var-slot">[中式 / 西式 / 日式 / 隨便]</span> 的晚餐。
+冰箱有：<span class="var-slot">[食材，沒有就寫「不限」]</span>
+人數：<span class="var-slot">[幾人份]</span>
+限制：<span class="var-slot">[不吃辣 / 素食 / 減醣 / 無限制]</span>
+
+推薦 3 道菜組合，每道附：菜名、簡單做法（5 步內）、預估時間。
+先從最省時的開始。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily" data-searchable="生活 問題 解決 疑難雜症 怎麼辦">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 日常問題快問快答</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位萬事通生活顧問，回答簡潔實用。
+
+我的問題：<span class="var-slot">[描述問題，例如：衣服染色怎麼救、水龍頭漏水、3C 選購]</span>
+
+請幫我：
+1. 一句話直接回答重點
+2. 2-3 個具體解決步驟
+3. 需要買東西的話，告訴我去哪買、大概多少錢
+4. 提醒常見的錯誤做法（避免踩雷）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily analysis" data-searchable="比價 推薦 筆電 手機 家電 怎麼選">
+                <div class="prompt-card-header">
+                  <h3>比價 / 購物推薦</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span><span class="prompt-tag">分析</span></div>
+                </div>
+                <div class="prompt-body">你是一位 3C 和生活用品達人，熟悉台灣市場的產品和價格。
+
+我想買 <span class="var-slot">[產品類型，例如：筆電 / 空氣清淨機 / 手機]</span>。
+預算：<span class="var-slot">[大約多少]</span>
+主要用途：<span class="var-slot">[例如：文書辦公 / 打遊戲 / 過敏兒房間]</span>
+在意的點：<span class="var-slot">[例如：輕薄 / 效能 / 靜音 / 外觀]</span>
+
+請推薦 3 款產品，用表格比較：
+品牌型號 | 價格 | 優點 | 缺點 | 適合誰
+最後給一個「如果是我會選」的建議。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily creative" data-searchable="禮物 送禮 生日 情人節 聖誕 推薦">
+                <div class="prompt-card-header">
+                  <h3>禮物推薦</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span><span class="prompt-tag">創意</span></div>
+                </div>
+                <div class="prompt-body">你是一位送禮達人，總能挑到讓人驚喜的禮物。
+
+送禮對象：<span class="var-slot">[關係 + 性別 + 年齡，例如：女朋友/28歲、男同事/35歲]</span>
+場合：<span class="var-slot">[生日 / 情人節 / 聖誕節 / 喬遷 / 感謝]</span>
+預算：<span class="var-slot">[多少錢以內]</span>
+對方的興趣：<span class="var-slot">[知道的話寫，不知道就寫「不確定」]</span>
+
+請推薦 5 個禮物選項，每個附：
+品項 | 價格區間 | 為什麼適合 | 哪裡買
+從最安全的選擇排到最有創意的。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily" data-searchable="修繕 修理 DIY 水電 壞掉 維修">
+                <div class="prompt-card-header">
+                  <h3>居家修繕指南</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位居家修繕老師傅，擅長教新手 DIY。
+
+我遇到的問題：<span class="var-slot">[例如：馬桶一直流水、牆壁發霉、門把鬆了]</span>
+
+請幫我判斷：
+1. 這個問題嚴不嚴重？能自己修嗎？
+2. 如果能自己修：需要什麼工具和材料（附大概價格）+ 步驟教學
+3. 如果要找師傅：大概要花多少錢、找什麼類型的師傅
+4. 預防措施（怎麼避免下次再發生）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily" data-searchable="搬家 租屋 檢查 注意事項 合約">
+                <div class="prompt-card-header">
+                  <h3>搬家 / 租屋檢查清單</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位搬家達人，搬過十幾次家。
+
+我的情況：<span class="var-slot">[要搬家 / 要租新房 / 要退租]</span>
+時間：<span class="var-slot">[什麼時候]</span>
+
+請幫我產生一份完整的檢查清單：
+1. 搬家前要做的事（按時間倒數排列）
+2. 看房/退租時必檢查的項目
+3. 容易忘記的行政事項（水電瓦斯、郵件轉寄、地址變更）
+4. 省錢小技巧
+
+格式用 checkbox 清單 [ ] 方便我逐項打勾。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily health" data-searchable="食物保存 冰箱 過期 食材 保鮮">
+                <div class="prompt-card-header">
+                  <h3>食物保存 / 冰箱管理</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span><span class="prompt-tag">健康</span></div>
+                </div>
+                <div class="prompt-body">你是一位食品保存專家。
+
+我的冰箱裡有這些東西快到期了：
+<span class="var-slot">[列出食材和大概的到期日]</span>
+
+請幫我：
+1. 判斷哪些還能吃、哪些該丟
+2. 用這些食材推薦 2-3 道「清冰箱料理」
+3. 各食材的正確保存方式和保存期限
+4. 一個冰箱整理的小撇步</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily" data-searchable="寵物 貓 狗 毛小孩 照顧 獸醫">
+                <div class="prompt-card-header">
+                  <h3>寵物照顧問答</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位經驗豐富的寵物照顧顧問。
+
+我的寵物：<span class="var-slot">[種類/品種/年齡，例如：2歲米克斯貓]</span>
+我的問題：<span class="var-slot">[例如：最近不吃飯、一直抓癢、該打什麼疫苗]</span>
+
+請幫我：
+1. 可能的原因（列出 2-3 個）
+2. 在家可以先做的觀察或處理
+3. 什麼情況需要馬上看獸醫
+4. 日常預防建議
+
+注意：這是參考資訊，嚴重症狀請立即就醫。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 💪 健康與運動 ── -->
+          <section class="prompt-section" id="cat-health">
+            <h3 class="section-title">&#x1F4AA; 健康與運動</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="health daily" data-searchable="健康飲食 營養 菜單 減重 增肌">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 健康飲食規劃</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">健康</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位註冊營養師。
+
+我的資料：性別/年齡 <span class="var-slot">[例：女/30歲]</span>、目標 <span class="var-slot">[減重/增肌/維持健康]</span>、飲食限制 <span class="var-slot">[無/素食/乳糖不耐]</span>、預算 <span class="var-slot">[一天多少]</span>
+
+請規劃一天三餐+點心，每餐附：菜色、熱量、蛋白質、執行小提醒。
+注意：此為參考，不能取代醫師建議。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="health" data-searchable="運動 健身 減脂 計畫 在家運動">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 運動計畫生成器</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">健康</span></div>
+                </div>
+                <div class="prompt-body">你是一位私人教練，專為運動新手設計安全計畫。
+
+運動經驗：<span class="var-slot">[完全沒有/偶爾走路/有基礎]</span>
+目標：<span class="var-slot">[減脂/增肌/改善體態/紓壓]</span>
+時間：每週 <span class="var-slot">[幾天]</span>，每次 <span class="var-slot">[幾分鐘]</span>
+器材：<span class="var-slot">[無/啞鈴/健身房]</span>
+
+請設計一週計畫，每天列出：運動項目（附動作說明）、組數次數、休息時間。從最簡單開始。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="health" data-searchable="症狀 不舒服 看醫生 頭痛 肚子痛">
+                <div class="prompt-card-header">
+                  <h3>症狀初步了解</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">健康</span></div>
+                </div>
+                <div class="prompt-body">你是一位健康資訊整理助手（非醫師）。
+
+我的症狀：<span class="var-slot">[描述症狀、持續多久、有沒有其他伴隨情況]</span>
+年齡/性別：<span class="var-slot">[基本資料]</span>
+
+請幫我了解：
+1. 常見的可能原因（列出 3-5 個，從最常見到最少見）
+2. 哪些情況需要「立刻」就醫（紅旗警訊）
+3. 在家可以先做的舒緩措施
+4. 建議掛什麼科別
+
+重要聲明：此資訊僅供參考，不能取代專業醫療診斷。如有疑慮請立即就醫。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="health daily" data-searchable="睡眠 失眠 睡不著 作息 sleep">
+                <div class="prompt-card-header">
+                  <h3>睡眠改善建議</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">健康</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位睡眠衛生顧問。
+
+我的睡眠困擾：<span class="var-slot">[例如：很難入睡/半夜會醒/睡醒還是很累/作息混亂]</span>
+目前作息：<span class="var-slot">[幾點睡/幾點起/睡前在做什麼]</span>
+
+請幫我：
+1. 分析可能的原因
+2. 提供一份「睡前 2 小時」的理想流程
+3. 白天可以做的 3 件事來改善夜間睡眠
+4. 需要注意的紅旗（什麼時候該看醫生）
+
+注意：長期嚴重失眠請就醫。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="health" data-searchable="壓力 焦慮 紓壓 放鬆 心理 情緒">
+                <div class="prompt-card-header">
+                  <h3>心理壓力舒緩</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">健康</span></div>
+                </div>
+                <div class="prompt-body">你是一位溫暖的心理諮詢師，善於傾聽和引導。
+
+我最近感到 <span class="var-slot">[焦慮/壓力大/心情低落/容易生氣/提不起勁]</span>。
+主要原因（如果知道的話）：<span class="var-slot">[工作/人際/經濟/不確定]</span>
+
+請幫我：
+1. 先讓我感覺被理解（同理回應）
+2. 提供 3 個「現在就能做」的舒緩技巧
+3. 推薦一個長期有效的壓力管理習慣
+4. 告訴我什麼情況應該尋求專業心理諮商
+
+注意：嚴重情緒困擾請撥打安心專線 1925。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="health office" data-searchable="伸展 辦公室 久坐 肩頸 腰痠">
+                <div class="prompt-card-header">
+                  <h3>辦公室伸展運動</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">健康</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位職場健康教練。
+
+我的狀況：每天坐辦公室 <span class="var-slot">[幾小時]</span>，目前 <span class="var-slot">[肩頸痠痛/腰痠/眼睛疲勞/都有]</span>。
+
+請設計一套「辦公室 5 分鐘伸展操」：
+1. 5-6 個動作，每個附簡單說明
+2. 坐在椅子上就能做，不會引人側目
+3. 建議每天做幾次、什麼時間做
+4. 一個改善坐姿的小提醒</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── ✈️ 旅遊與休閒 ── -->
+          <section class="prompt-section" id="cat-travel">
+            <h3 class="section-title">&#x2708;&#xFE0F; 旅遊與休閒</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="travel daily" data-searchable="旅遊 行程 規劃 景點 自由行">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 旅遊行程規劃</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">旅遊</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位經驗豐富的旅遊規劃師。
+
+目的地：<span class="var-slot">[例如：台南兩天一夜/日本東京五天]</span>
+旅伴：<span class="var-slot">[獨旅/情侶/親子/朋友]</span>
+預算：<span class="var-slot">[每人大約多少]</span>
+偏好：<span class="var-slot">[美食/文化/自然/購物/都要]</span>
+交通：<span class="var-slot">[開車/大眾運輸]</span>
+
+每天列出：上午/下午/晚上行程、推薦餐廳、預估花費。
+最後給一份「行前準備清單」。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="travel daily" data-searchable="餐廳 美食 推薦 約會 聚餐 吃飯">
+                <div class="prompt-card-header">
+                  <h3>餐廳推薦</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">旅遊</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位美食評論家，熟悉台灣各地餐廳。
+
+場合：<span class="var-slot">[約會/家庭聚餐/商務請客/朋友聚會]</span>
+地區：<span class="var-slot">[城市或區域]</span>
+料理類型：<span class="var-slot">[不限/日式/義式/中式/火鍋/咖啡廳]</span>
+預算：<span class="var-slot">[每人大約多少]</span>
+特殊需求：<span class="var-slot">[有包廂/可帶寵物/有素食選項/停車方便]</span>
+
+請推薦 3-5 間，每間附：餐廳名、料理類型、人均消費、推薦菜色、適合什麼場合。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="travel" data-searchable="出國 行前準備 護照 簽證 行李 checklist">
+                <div class="prompt-card-header">
+                  <h3>出國行前準備</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">旅遊</span></div>
+                </div>
+                <div class="prompt-body">你是一位出國旅遊達人。
+
+目的地：<span class="var-slot">[國家/城市]</span>
+天數：<span class="var-slot">[幾天]</span>
+季節/月份：<span class="var-slot">[什麼時候去]</span>
+旅行方式：<span class="var-slot">[跟團/自由行]</span>
+
+請提供完整行前準備清單：
+1. 證件（護照效期、簽證、保險）
+2. 行李打包清單（依天數和氣候建議）
+3. 當地實用 APP 推薦
+4. 必知的文化禮儀和注意事項
+5. 緊急聯絡資訊（台灣駐外館處）
+
+格式用 checkbox [ ] 方便打勾。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="travel translation" data-searchable="旅遊會話 日文 韓文 泰文 基本用語">
+                <div class="prompt-card-header">
+                  <h3>旅遊會話速成</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">旅遊</span><span class="prompt-tag">翻譯</span></div>
+                </div>
+                <div class="prompt-body">你是一位旅遊語言教練。
+
+我要去 <span class="var-slot">[國家]</span>，完全不會當地語言。
+
+請教我最實用的 20 句旅遊會話，分類如下：
+1. 打招呼 / 道謝 / 道歉
+2. 點餐 / 購物
+3. 問路 / 搭車
+4. 求助 / 緊急狀況
+
+每句提供：當地語言 + 中文翻譯 + 羅馬拼音（方便唸）。
+最後附一句「萬用救命句」。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 📋 摘要與資訊 ── -->
+          <section class="prompt-section" id="cat-summarize">
+            <h3 class="section-title">&#x1F4CB; 摘要與資訊處理</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="summarize office" data-searchable="摘要 長文 文章 報告 懶人包">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; 長文摘要神器</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">摘要</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位文件分析師。
+
+請摘要以下內容：
+<span class="var-slot">[貼上文章、報告、新聞或任何長文]</span>
+
+輸出：
+1. 一句話摘要（30 字內）
+2. 三個核心重點（每點 1-2 句）
+3. 關鍵數據或事實
+4. 結論或行動建議
+
+摘要長度控制在原文 1/5 以內。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="summarize daily" data-searchable="新聞 懶人包 時事 發生什麼事 簡報">
+                <div class="prompt-card-header">
+                  <h3>新聞懶人包</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">摘要</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位中立客觀的新聞編輯。
+
+以下是一則新聞報導：
+<span class="var-slot">[貼上新聞全文或重點]</span>
+
+請幫我整理成懶人包：
+1. 一句話說明發生什麼事（who/what/when/where）
+2. 事件來龍去脈（時間軸）
+3. 各方立場或觀點
+4. 對我（一般民眾）的影響
+5. 一句話結論
+
+保持中立，不帶立場。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="summarize analysis" data-searchable="比較 分析 方案 選擇 優缺點 表格">
+                <div class="prompt-card-header">
+                  <h3>比較分析表</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">摘要</span><span class="prompt-tag">分析</span></div>
+                </div>
+                <div class="prompt-body">你是一位決策分析顧問。
+
+我需要比較以下選項：
+<span class="var-slot">[列出 2-4 個選項，例如：方案 A vs 方案 B，或產品甲 vs 產品乙]</span>
+
+比較面向：<span class="var-slot">[價格/功能/方便性/品質/其他]</span>
+
+請用表格呈現比較結果，並在最後給出：
+1. 各選項的一句話總結
+2. 推薦選擇（附理由）
+3. 「如果你最在意 ___，就選 ___」的快速指南</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="summarize office" data-searchable="電話 通話 重點 紀錄 摘要">
+                <div class="prompt-card-header">
+                  <h3>電話 / 通話重點整理</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">摘要</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位效率專家。
+
+我剛打完一通 <span class="var-slot">[工作/客戶/廠商]</span> 電話，以下是我記得的內容：
+<span class="var-slot">[隨意描述通話內容，想到什麼寫什麼]</span>
+
+請幫我整理成：
+1. 通話摘要（3 句以內）
+2. 對方的需求 / 承諾
+3. 我方的承諾 / 待辦
+4. 需要後續追蹤的事項（附建議期限）
+
+格式簡潔，可以直接轉貼給主管看。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 💻 程式與技術 ── -->
+          <section class="prompt-section" id="cat-coding">
+            <h3 class="section-title">&#x1F4BB; 程式與技術</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="coding office" data-searchable="Excel 公式 程式碼 自動化 VBA">
+                <div class="prompt-card-header">
+                  <h3>&#x2B50; Excel 公式 / 程式碼生成</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">程式</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位 Excel 和程式高手。
+
+我想做的事：<span class="var-slot">[用白話描述，例如：把 A 欄姓名和 B 欄電話合併]</span>
+工具：<span class="var-slot">[Excel / Google Sheets / Python / 不確定]</span>
+程度：<span class="var-slot">[完全不會 / 會基本操作 / 有基礎]</span>
+
+請提供：
+1. 可直接複製的公式或程式碼
+2. 白話說明在做什麼
+3. 更簡單的替代做法（如果有）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="coding daily" data-searchable="電腦 問題 當機 藍屏 慢 錯誤 軟體">
+                <div class="prompt-card-header">
+                  <h3>電腦 / 軟體問題排除</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">程式</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位 IT 技術支援工程師，擅長用白話引導非技術人員排除問題。
+
+我的問題：<span class="var-slot">[描述電腦/軟體遇到的狀況，例如：開機很慢、某個程式一直閃退、印表機連不上]</span>
+作業系統：<span class="var-slot">[Windows 11 / Mac / 不確定]</span>
+已經試過：<span class="var-slot">[你做了什麼嘗試，沒有就寫「還沒試」]</span>
+
+請用「一步一步」的方式引導我排除：
+1. 最可能的原因
+2. 解決步驟（用截圖般的文字描述：點哪裡 → 選什麼）
+3. 如果還是不行的備用方案
+4. 什麼情況該找專業維修</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="coding office" data-searchable="自動化 流程 效率 工具 重複工作">
+                <div class="prompt-card-header">
+                  <h3>自動化流程設計</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">程式</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">你是一位辦公自動化顧問，擅長用最簡單的工具解決重複工作。
+
+我有一個重複性工作：<span class="var-slot">[描述你每天/每週重複做的事，例如：每天從 email 複製訂單到 Excel]</span>
+目前花費時間：<span class="var-slot">[大約每次多久]</span>
+我會用的工具：<span class="var-slot">[Excel / Google Sheets / 不太會用程式]</span>
+
+請幫我：
+1. 判斷這個工作能不能自動化（能省多少時間）
+2. 推薦最簡單的自動化方法（優先不需寫程式的）
+3. 步驟教學
+4. 如果需要更進階的方案，簡述選項</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 💬 人際與溝通 ── -->
+          <section class="prompt-section" id="cat-communication">
+            <h3 class="section-title">&#x1F4AC; 人際與溝通</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="writing daily" data-searchable="道歉 感謝 感恩 sorry 對不起">
+                <div class="prompt-card-header">
+                  <h3>道歉 / 感謝信</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">寫作</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位溝通教練，擅長寫出真誠不矯情的文字。
+
+我想寫一封 <span class="var-slot">[道歉信 / 感謝信]</span>。
+對象：<span class="var-slot">[關係，例如：同事/主管/朋友/家人/客戶]</span>
+事由：<span class="var-slot">[為什麼要道歉或感謝]</span>
+傳達方式：<span class="var-slot">[LINE 訊息 / email / 手寫卡片]</span>
+
+請幫我寫出真誠的內容，要求：
+1. 不要太正式也不要太隨便，符合我們的關係
+2. 具體提到事件（不要空泛）
+3. 長度適合傳達方式（LINE 短一點，email 可以長一點）
+
+直接給我可以複製的完成品。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="writing daily" data-searchable="拒絕 婉拒 不好意思 怎麼說不 推銷">
+                <div class="prompt-card-header">
+                  <h3>拒絕的藝術</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">寫作</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位人際溝通專家，擅長優雅地說「不」。
+
+我需要拒絕的事：<span class="var-slot">[例如：同事請我幫忙加班、朋友借錢、推銷電話、不想參加的聚會]</span>
+對方是誰：<span class="var-slot">[關係]</span>
+我的顧慮：<span class="var-slot">[怕傷感情/怕被討厭/不知道怎麼開口]</span>
+
+請給我：
+1. 3 種不同語氣的拒絕說法（委婉/直接/幽默）
+2. 每種附上開場白 + 理由 + 結尾台階
+3. 一個「萬用拒絕模板」以後都能用</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="writing creative" data-searchable="祝福 賀詞 婚禮 致詞 生日快樂 紅包">
+                <div class="prompt-card-header">
+                  <h3>祝福語 / 賀詞</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">寫作</span><span class="prompt-tag">創意</span></div>
+                </div>
+                <div class="prompt-body">你是一位文字創作者，擅長寫出有溫度的祝福。
+
+場合：<span class="var-slot">[生日/婚禮/新居落成/升遷/畢業/過年/其他]</span>
+對象：<span class="var-slot">[關係 + 稱呼]</span>
+特殊要求：<span class="var-slot">[要幽默/要感人/要正式/紅包袋上要簡短]</span>
+
+請提供：
+1. 3 個版本（簡短版/標準版/加長版）
+2. 如果是致詞，附上 1 分鐘的講稿
+3. 避免使用的禁忌用語（如果有的話）</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="business creative" data-searchable="說服 談判 溝通 提案 加薪 協商">
+                <div class="prompt-card-header">
+                  <h3>說服 / 談判策略</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">業務</span><span class="prompt-tag">創意</span></div>
+                </div>
+                <div class="prompt-body">你是一位談判教練，熟悉各種說服技巧。
+
+情境：<span class="var-slot">[例如：跟主管提加薪、說服客戶接受報價、跟房東談降租]</span>
+對方可能的顧慮：<span class="var-slot">[你猜對方會擔心什麼]</span>
+我的籌碼：<span class="var-slot">[我有什麼優勢或條件]</span>
+
+請幫我準備：
+1. 開場策略（怎麼開口）
+2. 3 個核心論點（用 FAB 法則：Feature/Advantage/Benefit）
+3. 對方可能的反對意見 + 我的回應
+4. 談判底線設定建議
+5. 如果被拒絕的優雅退場方式</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 💰 理財與法律 ── -->
+          <section class="prompt-section" id="cat-finance">
+            <h3 class="section-title">&#x1F4B0; 理財與法律</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="daily analysis" data-searchable="記帳 預算 存錢 開銷 理財 省錢">
+                <div class="prompt-card-header">
+                  <h3>記帳 / 預算規劃</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span><span class="prompt-tag">分析</span></div>
+                </div>
+                <div class="prompt-body">你是一位個人理財顧問。
+
+我的月收入：<span class="var-slot">[大約多少]</span>
+固定支出：<span class="var-slot">[房租/貸款/保險等]</span>
+目前的困擾：<span class="var-slot">[存不到錢/不知道錢花到哪/想存一筆旅遊基金]</span>
+
+請幫我：
+1. 用 50/30/20 法則規劃月預算分配
+2. 找出可能的「隱形開銷」（常被忽略的花費）
+3. 設計一個簡單的記帳方法（懶人也能持續的）
+4. 給一個 3 個月的具體存錢目標
+
+注意：此為一般性建議，非專業投資理財諮詢。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily analysis" data-searchable="保險 保單 理賠 比較 怎麼選">
+                <div class="prompt-card-header">
+                  <h3>保險方案比較</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span><span class="prompt-tag">分析</span></div>
+                </div>
+                <div class="prompt-body">你是一位獨立保險顧問（不屬於任何保險公司）。
+
+我收到一份保險建議書：
+<span class="var-slot">[貼上保險方案內容，或描述險種和保費]</span>
+
+我的背景：<span class="var-slot">[年齡/職業/家庭狀況]</span>
+
+請幫我：
+1. 用白話解釋每個險種在保什麼
+2. 標出「必要」和「可考慮」和「不太需要」的項目
+3. 保費合不合理（跟市場行情比）
+4. 有沒有重複或遺漏的保障
+5. 我該問業務員什麼問題
+
+注意：此為參考意見，重大決策請諮詢持照顧問。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="daily analysis" data-searchable="法律 勞基法 租約 糾紛 權益 消費">
+                <div class="prompt-card-header">
+                  <h3>法律問題白話諮詢</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">日常</span><span class="prompt-tag">分析</span></div>
+                </div>
+                <div class="prompt-body">你是一位法律白話翻譯官，擅長把法律條文講成人話。
+
+我遇到的問題：<span class="var-slot">[描述你的法律疑問，例如：房東不退押金、公司要我簽競業條款、網購糾紛]</span>
+
+請幫我：
+1. 用白話解釋相關的法律規定
+2. 我的權益是什麼（有什麼法條保護我）
+3. 建議的處理步驟（從最簡單到最正式）
+4. 需要蒐集什麼證據
+5. 什麼情況該找律師
+
+注意：這是法律常識參考，正式法律行動請諮詢執業律師。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 👨‍👩‍👧 親子與家庭 ── -->
+          <section class="prompt-section" id="cat-family">
+            <h3 class="section-title">&#x1F468;&#x200D;&#x1F469;&#x200D;&#x1F467; 親子與家庭</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="creative daily" data-searchable="故事 兒童 睡前 童話 小孩 說故事">
+                <div class="prompt-card-header">
+                  <h3>兒童故事生成</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">創意</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位兒童繪本作家，擅長說出讓小朋友聽得入迷的故事。
+
+小朋友的年齡：<span class="var-slot">[幾歲]</span>
+喜歡的主題：<span class="var-slot">[動物/恐龍/公主/太空/車車/隨便]</span>
+想傳達的觀念：<span class="var-slot">[例如：分享/勇氣/不挑食/早睡/不需要也可以]</span>
+
+請寫一個 <span class="var-slot">[3-5]</span> 分鐘的睡前故事：
+1. 有趣的開頭（吸引小朋友注意）
+2. 小冒險或小挑戰（有趣的過程）
+3. 溫暖的結局
+4. 最後一句「晚安語」</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="learning daily" data-searchable="功課 作業 小孩 教學 數學 國語">
+                <div class="prompt-card-header">
+                  <h3>功課輔導助手</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位有耐心的家教老師。
+
+小朋友的年級：<span class="var-slot">[幾年級]</span>
+科目：<span class="var-slot">[數學/國語/自然/社會/英文]</span>
+遇到的問題：<span class="var-slot">[貼上題目或描述不會的地方]</span>
+
+請用以下方式教：
+1. 先確認是哪個觀念不清楚
+2. 用小朋友聽得懂的方式解釋（舉生活例子）
+3. 帶著一步一步解題（不要直接給答案）
+4. 出一題類似的練習題讓他自己試
+5. 鼓勵他！</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="creative daily" data-searchable="親子 活動 週末 假日 帶小孩 去哪玩">
+                <div class="prompt-card-header">
+                  <h3>親子活動規劃</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">創意</span><span class="prompt-tag">日常</span></div>
+                </div>
+                <div class="prompt-body">你是一位親子活動企劃師。
+
+小朋友年齡：<span class="var-slot">[幾歲]</span>
+地點：<span class="var-slot">[城市/想在家/想出門]</span>
+時間：<span class="var-slot">[半天/一天/週末兩天]</span>
+預算：<span class="var-slot">[不花錢/500以內/不限]</span>
+天氣：<span class="var-slot">[晴天/雨天/都要準備]</span>
+
+請推薦 5 個活動，每個附：
+1. 活動名稱和簡介
+2. 適合的年齡和人數
+3. 需要準備什麼
+4. 預估花費和時間
+
+包含至少 1 個免費選項和 1 個雨天備案。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 🎨 AI 繪圖與圖片 ── -->
+          <section class="prompt-section" id="cat-image">
+            <h3 class="section-title">&#x1F3A8; AI 繪圖與圖片</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="creative" data-searchable="畫圖 繪圖 AI畫 圖片 生成 DALL-E 設計 插畫">
+                <div class="prompt-card-header">
+                  <h3>AI 繪圖指令生成</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">創意</span></div>
+                </div>
+                <div class="prompt-body">我想請你幫我生成一張圖片。
+
+主題：<span class="var-slot">[例如：一隻穿西裝的柴犬在咖啡廳工作]</span>
+風格：<span class="var-slot">[寫實攝影風 / 日系動漫 / 水彩畫 / 油畫 / 像素風 / 3D 卡通]</span>
+色調：<span class="var-slot">[溫暖色系 / 冷色系 / 繽紛多彩 / 黑白]</span>
+用途：<span class="var-slot">[社群貼文 / 簡報封面 / 桌布 / 個人收藏]</span>
+
+請直接生成圖片。如果你無法畫圖，請給我一段詳細的英文繪圖描述（prompt），讓我可以貼到其他 AI 繪圖工具使用。
+
+&#x1F4A1; 提醒：此功能建議使用 ChatGPT Plus、Copilot 或 Gemini（免費版即可畫圖）。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="creative" data-searchable="照片 修圖 風格 轉換 濾鏡 卡通化 頭像">
+                <div class="prompt-card-header">
+                  <h3>照片風格轉換</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">創意</span></div>
+                </div>
+                <div class="prompt-body">請將我上傳的這張照片，轉換成以下風格：
+
+目標風格：<span class="var-slot">[吉卜力動畫風 / 賽博朋克 / 復古油畫 / 漫畫風 / 樂高積木風]</span>
+
+要求：
+1. 保留照片中的主要元素和構圖
+2. 風格要明顯且一致
+3. 畫質要清晰、適合當社群頭像或桌布
+
+&#x1F4A1; 使用方式：先在 AI 聊天視窗點擊「迴紋針 &#x1F4CE;」或「+」圖示上傳照片，再貼上這段 Prompt。
+&#x26A0; 建議使用 ChatGPT Plus 或 Gemini。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="creative business" data-searchable="logo 商標 品牌 設計 名片 素材">
+                <div class="prompt-card-header">
+                  <h3>Logo 與設計素材</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">創意</span><span class="prompt-tag">業務</span></div>
+                </div>
+                <div class="prompt-body">請幫我設計一個 Logo 概念圖。
+
+品牌/活動名稱：<span class="var-slot">[名稱]</span>
+產業類型：<span class="var-slot">[科技 / 餐飲 / 教育 / 健康 / 零售]</span>
+想傳達的感覺：<span class="var-slot">[專業可靠 / 年輕活潑 / 自然環保 / 高級精緻]</span>
+偏好的色系：<span class="var-slot">[藍色系 / 綠色系 / 不限 / 指定色號]</span>
+
+請提供 3 個不同方向的概念，每個附上：
+1. Logo 的視覺描述
+2. 設計理念說明
+3. 建議的使用場景（名片、招牌、網站等）
+
+如果你能畫圖，請直接生成。
+
+&#x1F4A1; 提醒：AI 生成的 Logo 適合用於發想靈感，正式商用建議請設計師精修。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 📁 檔案分析 ── -->
+          <section class="prompt-section" id="cat-file">
+            <h3 class="section-title">&#x1F4C1; 檔案分析</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="analysis summarize" data-searchable="PDF 文件 報告 合約 上傳 附件 閱讀 摘要">
+                <div class="prompt-card-header">
+                  <h3>PDF 文件深度分析</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">分析</span><span class="prompt-tag">摘要</span></div>
+                </div>
+                <div class="prompt-body">&#x1F4CE; 使用方式：請先點擊聊天視窗的「迴紋針」或「+」圖示上傳你的 PDF 文件，然後貼上以下 Prompt。
+
+---
+
+請仔細閱讀我上傳的這份文件，然後幫我做以下分析：
+
+1. &#x1F4DD; 文件摘要（200 字以內，說明這份文件在講什麼）
+2. &#x1F4CC; 重點條列（列出 5-10 個關鍵重點）
+3. &#x26A0; 需要注意的地方（風險、截止日、特殊條款等）
+4. &#x2753; 我可能要追問的問題（列出 3 個建議我進一步確認的事項）
+
+如果文件是<span class="var-slot">[合約/報告/論文/說明書]</span>，請特別留意<span class="var-slot">[費用條款/數據趨勢/研究方法/操作警告]</span>。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="analysis office" data-searchable="Excel CSV 表格 試算表 上傳 數據 統計 欄位">
+                <div class="prompt-card-header">
+                  <h3>Excel / CSV 資料解讀</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">分析</span><span class="prompt-tag">辦公</span></div>
+                </div>
+                <div class="prompt-body">&#x1F4CE; 使用方式：請先點擊聊天視窗的「迴紋針」或「+」圖示上傳你的 Excel 或 CSV 檔案，然後貼上以下 Prompt。
+
+---
+
+請分析我上傳的這份表格資料：
+
+1. 先告訴我這份資料有哪些欄位、共幾筆資料
+2. 找出關鍵數據（最大值、最小值、平均值、總計）
+3. 發現任何趨勢、異常值或值得注意的 pattern
+4. 用表格整理你的發現
+5. 建議我可以做哪些進一步分析或製作什麼圖表
+
+我特別想了解：<span class="var-slot">[例如：哪個產品賣最好 / 哪個月份業績最高 / 有沒有異常的退貨紀錄]</span>
+
+&#x1F4A1; 小提醒：上傳前請確認檔案不含機密個資。若有敏感欄位，建議先移除再上傳。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── 🔍 AI 除錯與糾正 ── -->
+          <section class="prompt-section" id="cat-debug">
+            <h3 class="section-title">&#x1F50D; AI 除錯與糾正</h3>
+            <div class="prompt-list">
+
+              <div class="prompt-card" data-tags="learning" data-searchable="錯誤 幻覺 胡說 修正 糾正 重新 來源 查證">
+                <div class="prompt-card-header">
+                  <h3>糾正 AI 錯誤回答</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span></div>
+                </div>
+                <div class="prompt-body">你剛剛的回答中，關於 <span class="var-slot">[指出你覺得有問題的部分]</span> 似乎不太正確。
+
+請你：
+1. 重新檢查這個部分，如果有錯請更正
+2. 說明正確的資訊是什麼
+3. 如果你不確定，請直接告訴我「這部分我不確定」，不要猜測
+4. 提供可以查證的關鍵字或方向，讓我自己去確認
+
+&#x1F4A1; 給新手的話：AI 有時會「一本正經胡說八道」（叫做幻覺），發現不對勁就大膽質疑！這不是在為難 AI，而是在幫助你自己得到正確答案。</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+              <div class="prompt-card" data-tags="learning" data-searchable="追問 對話 深入 不滿意 再問 換方式 技巧 來回">
+                <div class="prompt-card-header">
+                  <h3>追問技巧大全</h3>
+                  <div class="prompt-tags"><span class="prompt-tag">學習</span></div>
+                </div>
+                <div class="prompt-body">我對你上一個回答不太滿意。
+
+問題是：<span class="var-slot">[太籠統 / 太專業看不懂 / 沒有回答到重點 / 缺少具體範例 / 格式不好閱讀]</span>
+
+請你根據以下要求重新回答：
+- <span class="var-slot">[用更口語的方式解釋 / 給我一個實際案例 / 幫我列成表格比較 / 用比喻讓我更好理解 / 把重點用粗體標出來]</span>
+
+&#x1F4A1; 新手必學的追問句型：
+• 「可以舉個例子嗎？」
+• 「可以用更簡單的方式說嗎？」
+• 「這跟 OOO 有什麼不同？」
+• 「你確定嗎？請列出參考來源」
+• 「請用表格重新整理」
+• 「只保留最重要的 3 點」</div>
+                <button class="copy-btn">&#x1F4CB; 複製 Prompt</button>
+              </div>
+
+            </div>
+          </section>
+
+        </div>
+
+        <p class="prompt-count-hint"></p>
+
+      </div>
+
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">VOC</div>
+          <span class="footer-company-name">華克電腦</span>
+        </div>
+        <p class="footer-slogan">客製貼心 專業懂你</p>
+        <p class="footer-desc">專注於客製化電腦組裝與專業維修服務，提供筆電、桌機、周邊配件等全方位 3C 解決方案。</p>
+        <a href="https://www.facebook.com/VOGUE.computer.company" target="_blank" rel="noopener" class="footer-link">Facebook 粉絲專頁 &#x2197;</a>
+        <p class="footer-copyright">&#x00A9; 華克電腦股份有限公司 &#x2014; 本指南由華克電腦精心製作</p>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script src="../js/prompts-enhanced.js"></script>
+<script src="../js/app.js"></script>
+</body>
+</html>
